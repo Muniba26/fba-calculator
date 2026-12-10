@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Terms & Conditions | FBA Calculator UAE",
+  description:
+    "Terms for using FBA Calculator UAE. Fee and profit results are estimates only; confirm final fees in Amazon Seller Central.",
+};
 
 export default function TermsPage() {
   return (

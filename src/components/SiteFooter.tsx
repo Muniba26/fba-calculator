@@ -10,7 +10,7 @@ export default function SiteFooter() {
         {/* Left side */}
         <div>
   <p className="text-sm text-black font-semibold">
-    © {new Date().getFullYear()} FBA Calculator UAE. All rights reserved.
+    © {new Date().getFullYear()}{" "}FBA Calculator UAE. All rights reserved.
   </p>
   <p className="mt-1 text-sm text-black/70">
     Tools and guides for Amazon sellers in the UAE and Saudi Arabia.

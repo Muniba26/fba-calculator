@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | FBA Calculator UAE",
+  description:
+    "How FBA Calculator UAE (fbacalculatoruae.com) handles calculator inputs, analytics and cookies.",
+};
 
 export default function PrivacyPage() {
   return (
@@ -18,7 +25,7 @@ export default function PrivacyPage() {
       <div className="bg-white rounded-2xl p-6 shadow-sm space-y-5 text-slate-700 leading-relaxed">
 
         <p>
-          This Privacy Policy explains how amazonfba collects, uses, and protects information when you use our website and tools.
+          This Privacy Policy explains how FBA Calculator UAE (fbacalculatoruae.com) collects, uses, and protects information when you use our website and tools.
         </p>
 
         <h2 className="font-semibold">1) What we collect</h2>

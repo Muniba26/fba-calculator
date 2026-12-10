@@ -21,6 +21,9 @@ export default function GuideToc() {
   const [items, setItems] = useState<TocItem[]>([]);
 
   useEffect(() => {
+    // Read headings from the rendered article (external DOM), then publish
+    // them to state on the next frame.
+    const frame = requestAnimationFrame(() => {
     const article = document.querySelector("[data-guide-content]");
     if (!article) return;
 
@@ -46,6 +49,8 @@ export default function GuideToc() {
     });
 
     setItems(tocItems);
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   if (items.length === 0) return null;

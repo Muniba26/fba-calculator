@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 
 type Market = "AED" | "SAR";
 
@@ -550,26 +550,31 @@ function formatMoney(value: number, market: Market) {
   return `${symbol} ${value.toFixed(2)}`;
 }
 
+function parseAmount(value: string) {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+}
+
 export default function FbaProfitCalculator() {
   const [market, setMarket] = useState<Market>("AED");
   const [category, setCategory] =
     useState<Category>("Health & Personal Care");
-  const [sellingPrice, setSellingPrice] = useState<number>(32);
+  const [sellingPriceInput, setSellingPriceInput] = useState<string>("32");
+  const [productCostInput, setProductCostInput] = useState<string>("12");
+  const [shippingCostInput, setShippingCostInput] = useState<string>("0");
+  const [ppcCostInput, setPpcCostInput] = useState<string>("0");
   const [tier, setTier] = useState<Tier>("Standard parcel");
   const [weight, setWeight] = useState<string>("≤ 0.25 kg");
 
-  useEffect(() => {
-    const weights = WEIGHT_OPTIONS[tier];
-    if (!weights.includes(weight)) {
-      setWeight(weights[0]);
-    }
-  }, [tier, weight]);
+  const sellingPrice = parseAmount(sellingPriceInput);
+  const productCost = parseAmount(productCostInput);
+  const shippingCost = parseAmount(shippingCostInput);
+  const ppcCost = parseAmount(ppcCostInput);
 
-  useEffect(() => {
-    if (market === "SAR" && sellingPrice === 32) {
-      setSellingPrice(32);
-    }
-  }, [market, sellingPrice]);
+  // If the selected weight does not exist for this tier, use its first option.
+  const effectiveWeight = WEIGHT_OPTIONS[tier].includes(weight)
+    ? weight
+    : WEIGHT_OPTIONS[tier][0];
 
   const result = useMemo(() => {
     const referral =
@@ -581,12 +586,18 @@ export default function FbaProfitCalculator() {
       market,
       sellingPrice,
       tier,
-      weight
+      effectiveWeight
     );
 
     const totalAmazonFees = referral.fee + fulfillmentFee;
+    // Money Amazon pays you before your own product costs.
     const netProceeds = sellingPrice - totalAmazonFees;
-    const margin = sellingPrice > 0 ? (netProceeds / sellingPrice) * 100 : 0;
+    // Money you invest per unit before the sale.
+    const investedCost = productCost + shippingCost + ppcCost;
+    const totalCosts = totalAmazonFees + investedCost;
+    const netProfit = sellingPrice - totalCosts;
+    const margin = sellingPrice > 0 ? (netProfit / sellingPrice) * 100 : 0;
+    const roi = investedCost > 0 ? (netProfit / investedCost) * 100 : null;
 
     return {
       referralFee: referral.fee,
@@ -594,9 +605,22 @@ export default function FbaProfitCalculator() {
       fulfillmentFee,
       totalAmazonFees,
       netProceeds,
+      investedCost,
+      totalCosts,
+      netProfit,
       margin,
+      roi,
     };
-  }, [market, category, sellingPrice, tier, weight]);
+  }, [
+    market,
+    category,
+    sellingPrice,
+    productCost,
+    shippingCost,
+    ppcCost,
+    tier,
+    effectiveWeight,
+  ]);
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-10">
@@ -607,8 +631,8 @@ export default function FbaProfitCalculator() {
           </h1>
           <p className="mt-2 text-neutral-600">
             {market === "AED"
-              ? "UAE calculator (Referral fee + FBA Fulfillment fee). No VAT/PPC."
-              : "Saudi calculator (Referral fee + FBA Fulfillment fee). No VAT/PPC."}
+              ? "UAE calculator: Amazon referral + FBA fulfillment fees, minus your product cost, shipping and PPC. VAT not included."
+              : "Saudi calculator: Amazon referral + FBA fulfillment fees, minus your product cost, shipping and PPC. VAT not included."}
           </p>
         </div>
 
@@ -656,17 +680,73 @@ export default function FbaProfitCalculator() {
             ))}
           </select>
 
-          <label className="mb-2 block text-sm font-medium text-neutral-700">
-            Selling price ({market})
-          </label>
-          <input
-            type="number"
-            min={0}
-            step="0.01"
-            value={sellingPrice}
-            onChange={(e) => setSellingPrice(Number(e.target.value))}
-            className="mb-6 w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
-          />
+          <div className="mb-6 grid gap-4 md:grid-cols-2">
+            <div>
+              <label className="mb-2 block text-sm font-medium text-neutral-700">
+                Selling price ({market})
+              </label>
+              <input
+                type="number"
+                min={0}
+                step="0.01"
+                inputMode="decimal"
+                value={sellingPriceInput}
+                onChange={(e) => setSellingPriceInput(e.target.value)}
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+              />
+            </div>
+
+            <div>
+              <label className="mb-2 block text-sm font-medium text-neutral-700">
+                Product cost per unit ({market})
+              </label>
+              <input
+                type="number"
+                min={0}
+                step="0.01"
+                inputMode="decimal"
+                value={productCostInput}
+                onChange={(e) => setProductCostInput(e.target.value)}
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+              />
+            </div>
+
+            <div>
+              <label className="mb-2 block text-sm font-medium text-neutral-700">
+                Shipping to Amazon per unit ({market}, optional)
+              </label>
+              <input
+                type="number"
+                min={0}
+                step="0.01"
+                inputMode="decimal"
+                value={shippingCostInput}
+                onChange={(e) => setShippingCostInput(e.target.value)}
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+              />
+            </div>
+
+            <div>
+              <label className="mb-2 block text-sm font-medium text-neutral-700">
+                PPC / ads cost per unit ({market}, optional)
+              </label>
+              <input
+                type="number"
+                min={0}
+                step="0.01"
+                inputMode="decimal"
+                value={ppcCostInput}
+                onChange={(e) => setPpcCostInput(e.target.value)}
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+              />
+            </div>
+          </div>
+
+          {sellingPrice <= 0 ? (
+            <p className="mb-6 rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-700">
+              Enter a selling price above 0 to see your profit.
+            </p>
+          ) : null}
 
           <div className="grid gap-4 md:grid-cols-2">
             <div>
@@ -691,7 +771,7 @@ export default function FbaProfitCalculator() {
                 Weight bracket
               </label>
               <select
-                value={weight}
+                value={effectiveWeight}
                 onChange={(e) => setWeight(e.target.value)}
                 className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
               >
@@ -716,14 +796,34 @@ export default function FbaProfitCalculator() {
             <span className="text-sm text-neutral-500">Live</span>
           </div>
 
-          <div className="mb-4 rounded-3xl border border-neutral-200 p-5">
-            <p className="text-sm text-neutral-500">Net proceeds (per unit)</p>
-            <p className="mt-2 text-5xl font-bold text-neutral-900">
+          <div
+            className="mb-4 rounded-3xl border border-neutral-200 p-5"
+            aria-live="polite"
+          >
+            <p className="text-sm text-neutral-500">Net profit (per unit)</p>
+            <p
+              className={`mt-2 text-5xl font-bold ${
+                result.netProfit >= 0 ? "text-neutral-900" : "text-red-700"
+              }`}
+            >
               {market === "AED" ? "AED" : "SAR"}{" "}
-              {result.netProceeds.toFixed(2)}
+              {result.netProfit.toFixed(2)}
             </p>
-            <p className="mt-2 text-sm text-neutral-500">
+            <p
+              className={`mt-2 text-sm ${
+                result.netProfit >= 0 ? "text-neutral-500" : "text-red-700"
+              }`}
+            >
               Margin: {result.margin.toFixed(2)}%
+              {"  •  "}
+              ROI:{" "}
+              {result.roi === null
+                ? "add product cost"
+                : `${result.roi.toFixed(2)}%`}
+            </p>
+            <p className="mt-1 text-xs text-neutral-500">
+              Margin = profit ÷ selling price. ROI = profit ÷ (product cost +
+              shipping + PPC).
             </p>
           </div>
 
@@ -745,7 +845,7 @@ export default function FbaProfitCalculator() {
             <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
               <span className="text-neutral-700">Fulfillment fee (auto)</span>
               <span className="font-semibold">
-                {formatMoney(result.fulfillmentFee, market)} • {tier}, {weight}
+                {formatMoney(result.fulfillmentFee, market)} • {tier}, {effectiveWeight}
               </span>
             </div>
 
@@ -755,7 +855,57 @@ export default function FbaProfitCalculator() {
                 {formatMoney(result.totalAmazonFees, market)}
               </span>
             </div>
+
+            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+              <span className="text-neutral-700">
+                Net proceeds (before your costs)
+              </span>
+              <span className="font-semibold">
+                {formatMoney(result.netProceeds, market)}
+              </span>
+            </div>
+
+            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+              <span className="text-neutral-700">Product cost</span>
+              <span className="font-semibold">
+                {formatMoney(productCost, market)}
+              </span>
+            </div>
+
+            {shippingCost > 0 ? (
+              <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+                <span className="text-neutral-700">Shipping to Amazon</span>
+                <span className="font-semibold">
+                  {formatMoney(shippingCost, market)}
+                </span>
+              </div>
+            ) : null}
+
+            {ppcCost > 0 ? (
+              <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+                <span className="text-neutral-700">PPC / ads cost</span>
+                <span className="font-semibold">
+                  {formatMoney(ppcCost, market)}
+                </span>
+              </div>
+            ) : null}
+
+            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+              <span className="text-neutral-700">Total costs (per unit)</span>
+              <span className="font-semibold">
+                {formatMoney(result.totalCosts, market)}
+              </span>
+            </div>
           </div>
+
+          <p className="mt-4 text-xs leading-relaxed text-neutral-500">
+            Referral fee has a minimum of {market} 1.00. Some categories
+            change referral % above a price threshold (for example 8% up to{" "}
+            {market} 50, then 15%), so your proceeds can drop when the price
+            crosses that threshold — that is Amazon&apos;s rule, not a bug.
+            VAT, storage and returns are not included; always confirm final
+            fees in Seller Central.
+          </p>
         </div>
       </div>
     </section>
