@@ -37,7 +37,8 @@ export default function CalculatorPreview() {
           : 0.15;
     const referralFee = Math.max(price * referralRate, 1);
 
-    const fbaEstimate = currency === "SAR" && price <= 25 ? 7.2 : 9.2;
+    const fbaEstimate =
+      price <= 25 ? 7.2 : currency === "AED" && price > 50 ? 10.2 : 9.2;
 
     const profit = price - cost - referralFee - fbaEstimate;
     const margin = (profit / price) * 100;
