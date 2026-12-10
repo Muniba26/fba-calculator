@@ -17,6 +17,7 @@ type Category =
   | "Baby"
   | "Beauty"
   | "Books"
+  | "Business & Industrial Supplies"
   | "Camera"
   | "Consumer Electronics"
   | "Electronics Accessories"
@@ -60,6 +61,7 @@ const ALL_CATEGORIES: Category[] = [
   "Baby",
   "Beauty",
   "Books",
+  "Business & Industrial Supplies",
   "Camera",
   "Consumer Electronics",
   "Electronics Accessories",
@@ -239,7 +241,59 @@ const SAUDI_FBA_HIGH: Record<Tier, Record<string, number>> = {
   },
 };
 
-const UAE_FBA: Record<Tier, Record<string, number>> = {
+// UAE FBA fulfilment fees (AED per unit, excl. VAT), checked 10 Dec 2026
+// against sell.amazon.ae/pricing (1 Aug 2025 table: price <= AED 25 and
+// above AED 25) plus Amazon.ae's 1 Dec 2026 change, which added a higher
+// column for items priced above AED 50. The old "above AED 25" column now
+// applies to prices above AED 25 up to AED 50.
+const UAE_FBA_LOW: Record<Tier, Record<string, number>> = {
+  "Small envelope": {
+    "≤ 0.1 kg": 5.5,
+  },
+  "Standard envelope": {
+    "≤ 0.1 kg": 6.0,
+    "≤ 0.2 kg": 6.2,
+    "≤ 0.5 kg": 6.5,
+  },
+  "Large envelope": {
+    "≤ 1 kg": 7.0,
+  },
+  "Standard parcel": {
+    "≤ 0.25 kg": 7.2,
+    "≤ 0.5 kg": 7.5,
+    "≤ 1 kg": 8.5,
+    "≤ 1.5 kg": 9.0,
+    "≤ 2 kg": 9.5,
+    "≤ 3 kg": 10.5,
+    "≤ 4 kg": 11.5,
+    "≤ 5 kg": 12.5,
+    "≤ 6 kg": 13.5,
+    "≤ 7 kg": 14.5,
+    "≤ 8 kg": 15.5,
+    "≤ 9 kg": 16.5,
+    "≤ 10 kg": 17.5,
+    "≤ 11 kg": 18.5,
+    "≤ 12 kg": 19.5,
+  },
+  "Oversize": {
+    "≤ 1 kg": 10.5,
+    "≤ 2 kg": 11.5,
+    "≤ 3 kg": 12.5,
+    "≤ 4 kg": 13.5,
+    "≤ 5 kg": 14.5,
+    "≤ 6 kg": 15.5,
+    "≤ 7 kg": 16.5,
+    "≤ 8 kg": 17.5,
+    "≤ 9 kg": 18.5,
+    "≤ 10 kg": 19.5,
+    "≤ 15 kg": 24.5,
+    "≤ 20 kg": 29.5,
+    "≤ 25 kg": 34.5,
+    "≤ 30 kg": 39.5,
+  },
+};
+
+const UAE_FBA_MID: Record<Tier, Record<string, number>> = {
   "Small envelope": {
     "≤ 0.1 kg": 7.5,
   },
@@ -249,40 +303,87 @@ const UAE_FBA: Record<Tier, Record<string, number>> = {
     "≤ 0.5 kg": 8.5,
   },
   "Large envelope": {
-    "≤ 1 kg": 9.0,
+    "≤ 1 kg": 7.5,
   },
   "Standard parcel": {
     "≤ 0.25 kg": 9.2,
     "≤ 0.5 kg": 9.5,
-    "≤ 1 kg": 10.0,
-    "≤ 1.5 kg": 11.5,
-    "≤ 2 kg": 12.0,
-    "≤ 3 kg": 13.0,
-    "≤ 4 kg": 14.0,
-    "≤ 5 kg": 15.0,
-    "≤ 6 kg": 16.0,
-    "≤ 7 kg": 17.0,
-    "≤ 8 kg": 18.0,
-    "≤ 9 kg": 19.0,
-    "≤ 10 kg": 20.0,
-    "≤ 11 kg": 21.0,
-    "≤ 12 kg": 22.0,
+    "≤ 1 kg": 10.5,
+    "≤ 1.5 kg": 11.0,
+    "≤ 2 kg": 11.5,
+    "≤ 3 kg": 12.5,
+    "≤ 4 kg": 13.5,
+    "≤ 5 kg": 14.5,
+    "≤ 6 kg": 15.5,
+    "≤ 7 kg": 16.5,
+    "≤ 8 kg": 17.5,
+    "≤ 9 kg": 18.5,
+    "≤ 10 kg": 19.5,
+    "≤ 11 kg": 20.5,
+    "≤ 12 kg": 21.5,
   },
-  Oversize: {
-    "≤ 1 kg": 14.0,
-    "≤ 2 kg": 15.0,
-    "≤ 3 kg": 16.0,
-    "≤ 4 kg": 17.0,
-    "≤ 5 kg": 18.0,
-    "≤ 6 kg": 19.0,
-    "≤ 7 kg": 20.0,
-    "≤ 8 kg": 21.0,
-    "≤ 9 kg": 22.0,
-    "≤ 10 kg": 23.0,
-    "≤ 15 kg": 28.0,
-    "≤ 20 kg": 33.0,
-    "≤ 25 kg": 38.0,
-    "≤ 30 kg": 43.0,
+  "Oversize": {
+    "≤ 1 kg": 12.5,
+    "≤ 2 kg": 13.5,
+    "≤ 3 kg": 14.5,
+    "≤ 4 kg": 15.5,
+    "≤ 5 kg": 16.5,
+    "≤ 6 kg": 17.5,
+    "≤ 7 kg": 18.5,
+    "≤ 8 kg": 19.5,
+    "≤ 9 kg": 20.5,
+    "≤ 10 kg": 21.5,
+    "≤ 15 kg": 26.5,
+    "≤ 20 kg": 31.5,
+    "≤ 25 kg": 36.5,
+    "≤ 30 kg": 41.5,
+  },
+};
+
+const UAE_FBA_HIGH: Record<Tier, Record<string, number>> = {
+  "Small envelope": {
+    "≤ 0.1 kg": 8.5,
+  },
+  "Standard envelope": {
+    "≤ 0.1 kg": 9.0,
+    "≤ 0.2 kg": 9.2,
+    "≤ 0.5 kg": 9.5,
+  },
+  "Large envelope": {
+    "≤ 1 kg": 10.0,
+  },
+  "Standard parcel": {
+    "≤ 0.25 kg": 10.2,
+    "≤ 0.5 kg": 10.5,
+    "≤ 1 kg": 11.5,
+    "≤ 1.5 kg": 12.0,
+    "≤ 2 kg": 13.5,
+    "≤ 3 kg": 14.5,
+    "≤ 4 kg": 15.5,
+    "≤ 5 kg": 16.5,
+    "≤ 6 kg": 18.5,
+    "≤ 7 kg": 19.5,
+    "≤ 8 kg": 20.5,
+    "≤ 9 kg": 21.5,
+    "≤ 10 kg": 22.5,
+    "≤ 11 kg": 23.5,
+    "≤ 12 kg": 24.5,
+  },
+  "Oversize": {
+    "≤ 1 kg": 14.5,
+    "≤ 2 kg": 15.5,
+    "≤ 3 kg": 18.5,
+    "≤ 4 kg": 19.5,
+    "≤ 5 kg": 20.5,
+    "≤ 6 kg": 21.5,
+    "≤ 7 kg": 23.5,
+    "≤ 8 kg": 24.5,
+    "≤ 9 kg": 25.5,
+    "≤ 10 kg": 26.5,
+    "≤ 15 kg": 31.5,
+    "≤ 20 kg": 36.5,
+    "≤ 25 kg": 41.5,
+    "≤ 30 kg": 46.5,
   },
 };
 
@@ -423,21 +524,35 @@ function getSaudiReferral(category: Category, price: number) {
   };
 }
 
+// UAE referral fees, checked 10 Dec 2026 against sell.amazon.ae/pricing,
+// including Amazon.ae's 1 Dec 2026 changes (PC Store 6.5%, Small
+// Appliances 14%, Toys 15%, Watches 16% up to AED 5,000 then 3%).
+// Perfumes use the FBA rate (13%), as this is an FBA calculator.
+// Minimum referral fee is AED 1 except Grocery and Pet Products (no minimum).
 function getUaeReferral(category: Category, price: number) {
   let fee = 0;
   let label = "";
+  let minimum = 1;
 
   switch (category) {
     case "Baby":
     case "Beauty":
     case "Health & Personal Care":
+    case "Personal Care Appliances":
       fee = price <= 50 ? price * 0.08 : price * 0.15;
       label = price <= 50 ? "8%" : "15%";
       break;
 
+    case "Pet Products":
+      fee = price <= 50 ? price * 0.08 : price * 0.15;
+      label = price <= 50 ? "8%" : "15%";
+      minimum = 0;
+      break;
+
     case "Grocery":
-      fee = price <= 25 ? price * 0.03 : price * 0.09;
-      label = price <= 25 ? "3%" : "9%";
+      fee = price <= 50 ? price * 0.05 : price * 0.11;
+      label = price <= 50 ? "5%" : "11%";
+      minimum = 0;
       break;
 
     case "Electronics Accessories":
@@ -449,54 +564,43 @@ function getUaeReferral(category: Category, price: number) {
 
     case "Furniture":
       fee =
-        Math.min(price, 250) * 0.10 + Math.max(price - 250, 0) * 0.15;
-      label = price <= 250 ? "10%" : "10% up to 250, then 15%";
+        Math.min(price, 750) * 0.15 + Math.max(price - 750, 0) * 0.10;
+      label = price <= 750 ? "15%" : "15% up to 750, then 10%";
       break;
 
     case "Jewelry":
       fee =
-        Math.min(price, 250) * 0.05 + Math.max(price - 250, 0) * 0.15;
-      label = price <= 250 ? "5%" : "5% up to 250, then 15%";
+        Math.min(price, 1000) * 0.16 + Math.max(price - 1000, 0) * 0.05;
+      label = price <= 1000 ? "16%" : "16% up to 1000, then 5%";
       break;
 
-    case "Consumer Electronics":
+    case "Watches":
+      fee =
+        Math.min(price, 5000) * 0.16 + Math.max(price - 5000, 0) * 0.03;
+      label = price <= 5000 ? "16%" : "16% up to 5000, then 3%";
+      break;
+
     case "Mobiles & Tablets":
-    case "Personal Computers":
-    case "Major appliances":
-    case "Video Game Consoles":
+    case "Gift Cards":
+    case "Home Entertainment":
       fee = price * 0.05;
       label = "5%";
       break;
 
-    case "Apparel":
-    case "Books":
-    case "Luggage":
-    case "Music":
-    case "Music instruments":
-    case "Office products":
-    case "Perfumes":
-    case "Pet Products":
-    case "Shoes":
-    case "Toys":
-    case "Home":
-    case "Kitchen":
-    case "Outdoor":
-    case "Tools & Home Improvement":
-    case "Video Games":
-    case "Video & DVD":
-    case "Sports":
-    case "Software":
-    case "Gift Cards":
-    case "Stamps collectibles":
-    case "Headphones & Portable audio":
-    case "All Other Categories":
-      fee = price * 0.15;
-      label = "15%";
+    case "Major appliances":
+    case "Video Game Consoles":
+      fee = price * 0.06;
+      label = "6%";
       break;
 
-    case "Automotive":
-      fee = price * 0.12;
-      label = "12%";
+    case "Personal Computers":
+      fee = price * 0.065;
+      label = "6.5%";
+      break;
+
+    case "Consumer Electronics":
+      fee = price * 0.07;
+      label = "7%";
       break;
 
     case "Camera":
@@ -504,29 +608,61 @@ function getUaeReferral(category: Category, price: number) {
       label = "8%";
       break;
 
-    case "Home Entertainment":
+    case "Music":
+    case "Software":
+    case "Video & DVD":
+    case "Stamps collectibles":
+    case "Headphones & Portable audio":
+    case "All Other Categories":
       fee = price * 0.10;
       label = "10%";
       break;
 
-    case "Personal Care Appliances":
-      fee = price <= 50 ? price * 0.08 : price * 0.13;
-      label = price <= 50 ? "8%" : "13%";
+    case "Business & Industrial Supplies":
+      fee = price * 0.11;
+      label = "11%";
       break;
 
-    case "Small Appliances":
+    case "Automotive":
       fee = price * 0.12;
       label = "12%";
       break;
 
-    default:
+    case "Perfumes":
+      fee = price * 0.13;
+      label = "13% (FBA)";
+      break;
+
+    case "Office products":
+    case "Sports":
+    case "Small Appliances":
+      fee = price * 0.14;
+      label = "14%";
+      break;
+
+    case "Apparel":
+    case "Books":
+    case "Home":
+    case "Kitchen":
+    case "Luggage":
+    case "Music instruments":
+    case "Outdoor":
+    case "Shoes":
+    case "Tools & Home Improvement":
+    case "Toys":
+    case "Video Games":
       fee = price * 0.15;
       label = "15%";
+      break;
+
+    default:
+      fee = price * 0.10;
+      label = "10%";
       break;
   }
 
   return {
-    fee: Math.max(fee, 1),
+    fee: Math.max(fee, minimum),
     label,
   };
 }
@@ -542,7 +678,13 @@ function getFulfillmentFee(
     return table[tier]?.[weight] ?? 0;
   }
 
-  return UAE_FBA[tier]?.[weight] ?? 0;
+  const table =
+    sellingPrice <= 25
+      ? UAE_FBA_LOW
+      : sellingPrice <= 50
+        ? UAE_FBA_MID
+        : UAE_FBA_HIGH;
+  return table[tier]?.[weight] ?? 0;
 }
 
 function formatMoney(value: number, market: Market) {
@@ -899,12 +1041,17 @@ export default function FbaProfitCalculator() {
           </div>
 
           <p className="mt-4 text-xs leading-relaxed text-neutral-500">
-            Referral fee has a minimum of {market} 1.00. Some categories
-            change referral % above a price threshold (for example 8% up to{" "}
-            {market} 50, then 15%), so your proceeds can drop when the price
-            crosses that threshold — that is Amazon&apos;s rule, not a bug.
-            VAT, storage and returns are not included; always confirm final
-            fees in Seller Central.
+            Referral fee minimum is {market} 1.00 (no minimum for UAE
+            Grocery and Pet Products). Some categories change referral %
+            above a price threshold (for example 8% up to {market} 50, then
+            15%), and UAE FBA fees have a higher column above AED 50 since
+            1 December 2026, so your proceeds can drop when the price
+            crosses a threshold — that is Amazon&apos;s rule, not a bug.
+            Fees checked 10 December 2026 against Amazon&apos;s official
+            pricing pages (sell.amazon.ae/pricing and
+            sell.amazon.sa/en/pricing), excluding VAT. VAT, storage and
+            returns are not included; always confirm final fees in Seller
+            Central.
           </p>
         </div>
       </div>
