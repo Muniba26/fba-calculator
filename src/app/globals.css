@@ -180,3 +180,97 @@ button:focus-visible {
     font-size: 13px;
   }
 }
+/* ================================
+   Animated hero (moving theme)
+================================ */
+.hero-animated {
+  background: linear-gradient(120deg, #ffedd5, #fff7ed, #ffffff, #fed7aa, #fff7ed);
+  background-size: 300% 300%;
+  animation: heroGradient 14s ease infinite;
+}
+
+@keyframes heroGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  filter: blur(2px);
+  animation: heroFloat 9s ease-in-out infinite;
+}
+
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-26px) translateX(10px); }
+}
+
+.hero-image-float {
+  animation: heroImageFloat 6s ease-in-out infinite;
+}
+
+@keyframes heroImageFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.hero-gradient-text {
+  background: linear-gradient(90deg, #ea580c, #f59e0b, #ea580c, #f97316);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: heroTextShine 5s linear infinite;
+}
+
+@keyframes heroTextShine {
+  to { background-position: 200% center; }
+}
+
+.hero-badge-dot {
+  animation: heroPulse 2s ease-in-out infinite;
+}
+
+@keyframes heroPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(1.35); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-animated,
+  .hero-orb,
+  .hero-image-float,
+  .hero-gradient-text,
+  .hero-badge-dot {
+    animation: none;
+  }
+}
+
+/* Animated deals ticker bar */
+.deals-ticker {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.deals-ticker-track {
+  display: flex;
+  gap: 0.75rem;
+  width: max-content;
+  animation: dealsScroll 36s linear infinite;
+}
+
+.deals-ticker:hover .deals-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes dealsScroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deals-ticker-track { animation: none; }
+}

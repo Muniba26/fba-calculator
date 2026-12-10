@@ -14,16 +14,19 @@ export default function HomePage() {
   return (
     <main className="px-4 sm:px-6 md:px-10 lg:px-16 max-w-[1400px] mx-auto w-full">
       {/* HERO */}
-      <section className="mt-6 rounded-[2rem] bg-gradient-to-br from-orange-100 via-[#FFF7ED] to-white border border-orange-100 px-6 py-10 md:px-12 md:py-14 shadow-sm">
-        <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-6">
+      <section className="hero-animated relative overflow-hidden mt-6 rounded-[2rem] border border-orange-100 px-6 py-10 md:px-12 md:py-14 shadow-sm">
+        <span aria-hidden="true" className="hero-orb h-40 w-40 bg-orange-300/40 -top-10 -left-10" />
+        <span aria-hidden="true" className="hero-orb h-24 w-24 bg-amber-300/50 top-1/3 right-[8%]" style={{ animationDelay: "-3s" }} />
+        <span aria-hidden="true" className="hero-orb h-16 w-16 bg-orange-400/30 bottom-6 left-[42%]" style={{ animationDelay: "-6s" }} />
+        <div className="relative grid grid-cols-1 lg:grid-cols-2 items-center gap-6">
           {/* TEXT */}
           <div className="max-w-xl">
             <span className="inline-flex items-center gap-2 rounded-full bg-white border border-orange-200 px-3 py-1 text-xs font-semibold text-orange-700 shadow-sm">
-              <span className="h-2 w-2 rounded-full bg-green-500" />
+              <span className="hero-badge-dot h-2 w-2 rounded-full bg-green-500" />
               Amazon fees updated 1 December 2026 · UAE &amp; KSA
             </span>
             <h1 className="mt-4 text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 leading-[1.05]">
-              Amazon FBA profit calculator for UAE &amp; KSA sellers
+              Amazon FBA profit calculator for <span className="hero-gradient-text">UAE &amp; KSA</span> sellers
             </h1>
 
             <p className="mt-5 text-lg text-gray-600 leading-relaxed">
@@ -73,8 +76,39 @@ export default function HomePage() {
   priority
   fetchPriority="high"
   sizes="(max-width: 768px) 90vw, 600px"
-  className="relative w-full h-auto object-contain drop-shadow-2xl"
+  className="hero-image-float relative w-full h-auto object-contain drop-shadow-2xl"
 />
+            </div>
+          </div>
+        </div>
+
+        {/* ANIMATED DEALS BAR */}
+        <div className="relative mt-10">
+          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-orange-700">
+            Trending product ideas — tap one to check its profit
+          </p>
+          <div className="deals-ticker">
+            <div className="deals-ticker-track">
+                <Link key={`deal-$0`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-40%</span>Wireless Earbuds · <span className="font-bold text-gray-900">AED 79</span></Link>
+                <Link key={`deal-$1`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-35%</span>Smart Watch · <span className="font-bold text-gray-900">AED 129</span></Link>
+                <Link key={`deal-$2`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Stanley-Style Bottle · <span className="font-bold text-gray-900">AED 65</span></Link>
+                <Link key={`deal-$3`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Best Seller</span>Period Pads XL · 32 pcs · <span className="font-bold text-gray-900">AED 32</span></Link>
+                <Link key={`deal-$4`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-25%</span>Gym Towel Set · <span className="font-bold text-gray-900">AED 45</span></Link>
+                <Link key={`deal-$5`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Kids Water Bottle · <span className="font-bold text-gray-900">AED 39</span></Link>
+                <Link key={`deal-$6`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-30%</span>Skincare Serum · <span className="font-bold text-gray-900">SAR 89</span></Link>
+                <Link key={`deal-$7`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Hot Deal</span>Kitchen Organizer · <span className="font-bold text-gray-900">AED 55</span></Link>
+                <Link key={`deal-$8`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-20%</span>Phone Stand · <span className="font-bold text-gray-900">SAR 49</span></Link>
+                <Link key={`deal-$9`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Yoga Mat · <span className="font-bold text-gray-900">AED 89</span></Link>
+                <Link key={`deal-copy-$0`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-40%</span>Wireless Earbuds · <span className="font-bold text-gray-900">AED 79</span></Link>
+                <Link key={`deal-copy-$1`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-35%</span>Smart Watch · <span className="font-bold text-gray-900">AED 129</span></Link>
+                <Link key={`deal-copy-$2`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Stanley-Style Bottle · <span className="font-bold text-gray-900">AED 65</span></Link>
+                <Link key={`deal-copy-$3`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Best Seller</span>Period Pads XL · 32 pcs · <span className="font-bold text-gray-900">AED 32</span></Link>
+                <Link key={`deal-copy-$4`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-25%</span>Gym Towel Set · <span className="font-bold text-gray-900">AED 45</span></Link>
+                <Link key={`deal-copy-$5`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Kids Water Bottle · <span className="font-bold text-gray-900">AED 39</span></Link>
+                <Link key={`deal-copy-$6`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-30%</span>Skincare Serum · <span className="font-bold text-gray-900">SAR 89</span></Link>
+                <Link key={`deal-copy-$7`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Hot Deal</span>Kitchen Organizer · <span className="font-bold text-gray-900">AED 55</span></Link>
+                <Link key={`deal-copy-$8`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">-20%</span>Phone Stand · <span className="font-bold text-gray-900">SAR 49</span></Link>
+                <Link key={`deal-copy-$9`} href="/calculator" className="flex shrink-0 items-center gap-2 rounded-full bg-white border border-orange-100 px-4 py-2 text-sm font-medium text-gray-800 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"><span className="rounded-full bg-orange-500 px-2 py-0.5 text-xs font-bold text-white">Trending</span>Yoga Mat · <span className="font-bold text-gray-900">AED 89</span></Link>
             </div>
           </div>
         </div>
