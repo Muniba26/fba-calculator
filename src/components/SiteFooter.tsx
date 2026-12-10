@@ -7,9 +7,9 @@ export default function SiteFooter() {
     <footer className="w-full bg-white border-t border-orange-100 text-gray-700">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <p className="text-sm text-gray-900 font-semibold">
-          \u00a9 {new Date().getFullYear()} FBA Calculator UAE
+          © {new Date().getFullYear()} FBA Calculator UAE
           <span className="ml-2 hidden sm:inline text-xs font-normal text-gray-500">
-            Independent tool \u2014 not affiliated with Amazon.
+            Independent tool — not affiliated with Amazon.
           </span>
         </p>
 
