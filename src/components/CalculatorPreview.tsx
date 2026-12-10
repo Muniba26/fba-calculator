@@ -62,7 +62,7 @@ export default function CalculatorPreview() {
 
   return (
     <section className="py-10">
-      <div className="bg-white border rounded-2xl p-6 md:p-8">
+      <div className="bg-white border border-orange-100 rounded-[1.75rem] p-6 md:p-8 shadow-[0_12px_40px_rgba(249,115,22,0.08)]">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div>
             <h2 className="text-2xl font-semibold text-gray-900">
@@ -76,7 +76,7 @@ export default function CalculatorPreview() {
 
           <Link
             href="/calculator"
-            className="inline-flex items-center justify-center bg-black text-white px-5 py-3 rounded-full hover:opacity-90 transition"
+            className="inline-flex items-center justify-center bg-orange-500 text-white font-semibold px-6 py-3 rounded-full shadow-md shadow-orange-500/25 hover:bg-orange-600 transition"
           >
             Open Full Calculator
           </Link>
@@ -84,7 +84,7 @@ export default function CalculatorPreview() {
 
         <div className="mt-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
           {/* Inputs */}
-          <div className="border rounded-xl p-5">
+          <div className="border border-gray-100 bg-[#FFFBF5] rounded-2xl p-5">
             <div className="flex items-center justify-between gap-3">
               <h3 className="font-semibold text-gray-900">Inputs</h3>
 
@@ -93,7 +93,7 @@ export default function CalculatorPreview() {
                   onClick={() => setCurrency("AED")}
                   className={`px-3 py-1 rounded-full border transition ${
                     currency === "AED"
-                      ? "bg-black text-white"
+                      ? "bg-orange-500 text-white border-orange-500"
                       : "bg-white text-gray-700 hover:bg-black/5"
                   }`}
                 >
@@ -103,7 +103,7 @@ export default function CalculatorPreview() {
                   onClick={() => setCurrency("SAR")}
                   className={`px-3 py-1 rounded-full border transition ${
                     currency === "SAR"
-                      ? "bg-black text-white"
+                      ? "bg-orange-500 text-white border-orange-500"
                       : "bg-white text-gray-700 hover:bg-black/5"
                   }`}
                 >
@@ -121,7 +121,7 @@ export default function CalculatorPreview() {
                   value={sellingPrice}
                   onChange={(e) => setSellingPrice(e.target.value)}
                   inputMode="decimal"
-                  className="mt-2 w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-black/20"
+                  className="mt-2 w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-orange-300 focus:border-orange-400"
                   placeholder={`e.g. 129 ${currency}`}
                 />
               </label>
@@ -134,7 +134,7 @@ export default function CalculatorPreview() {
                   value={productCost}
                   onChange={(e) => setProductCost(e.target.value)}
                   inputMode="decimal"
-                  className="mt-2 w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-black/20"
+                  className="mt-2 w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-orange-300 focus:border-orange-400"
                   placeholder={`e.g. 55 ${currency}`}
                 />
               </label>
@@ -148,7 +148,7 @@ export default function CalculatorPreview() {
           </div>
 
           {/* Output */}
-          <div className="border rounded-xl p-5">
+          <div className="border border-gray-100 bg-[#FFFBF5] rounded-2xl p-5">
             <h3 className="font-semibold text-gray-900">Preview Result</h3>
 
             {!result.valid ? (
@@ -170,7 +170,7 @@ export default function CalculatorPreview() {
                     Estimated profit
                   </div>
                   <div
-                    className={`text-sm font-semibold ${
+                    className={`text-xl font-extrabold ${
                       result.profit >= 0 ? "text-green-700" : "text-red-700"
                     }`}
                   >

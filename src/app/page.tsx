@@ -12,17 +12,21 @@ export const metadata: Metadata = {
 };
 export default function HomePage() {
   return (
-    <main className="px-6 md:px-10 lg:px-16">
+    <main className="px-4 sm:px-6 md:px-10 lg:px-16 max-w-[1400px] mx-auto w-full">
       {/* HERO */}
-      <section className="pt-10 md:pt-14 pb-10">
+      <section className="mt-6 rounded-[2rem] bg-gradient-to-br from-orange-100 via-[#FFF7ED] to-white border border-orange-100 px-6 py-10 md:px-12 md:py-14 shadow-sm">
         <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-6">
           {/* TEXT */}
           <div className="max-w-xl">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+            <span className="inline-flex items-center gap-2 rounded-full bg-white border border-orange-200 px-3 py-1 text-xs font-semibold text-orange-700 shadow-sm">
+              <span className="h-2 w-2 rounded-full bg-green-500" />
+              Amazon fees updated 1 December 2026 · UAE &amp; KSA
+            </span>
+            <h1 className="mt-4 text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 leading-[1.05]">
               Amazon FBA profit calculator for UAE &amp; KSA sellers
             </h1>
 
-            <p className="mt-4 text-gray-600">
+            <p className="mt-5 text-lg text-gray-600 leading-relaxed">
               Calculate Amazon referral fees, FBA fulfillment fees, net
               profit, margin and ROI in seconds — before you buy inventory.
             </p>
@@ -30,29 +34,36 @@ export default function HomePage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 href="/calculator"
-                className="bg-black text-white px-6 py-3 rounded-full hover:opacity-90 transition"
+                className="bg-orange-500 text-white font-semibold px-7 py-3.5 rounded-full shadow-md shadow-orange-500/25 hover:bg-orange-600 transition"
               >
                 Calculate FBA Profit Now
               </Link>
 
               <Link
                 href="/blog"
-                className="bg-white text-gray-900 px-6 py-3 rounded-full border hover:bg-black/5 transition"
+                className="bg-white text-gray-900 font-semibold px-7 py-3.5 rounded-full border border-gray-200 shadow-sm hover:border-orange-300 hover:text-orange-700 transition"
               >
                 Read the Blog: Amazon UAE &amp; KSA Selling
               </Link>
             </div>
 
-            <p className="mt-4 text-sm text-gray-600">
-              Free, no signup required. Independent tool — not affiliated
-              with Amazon. Always confirm final fees in Seller Central.
+            <ul className="mt-6 flex flex-wrap gap-2 text-sm font-medium text-gray-700">
+              {["Free · No signup", "AED + SAR", "Profit · Margin · ROI", "Fees checked Dec 2026"].map((chip) => (
+                <li key={chip} className="rounded-full bg-white/80 border border-orange-100 px-3 py-1.5 shadow-sm">
+                  {chip}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm text-gray-500">
+              Independent tool — not affiliated with Amazon. Always confirm
+              final fees in Seller Central.
             </p>
           </div>
 
           {/* IMAGE */}
           <div className="flex justify-center lg:justify-start">
             <div className="relative w-full max-w-[340px] md:max-w-[380px] lg:max-w-[420px] lg:-ml-10">
-              <div className="absolute -inset-8 rounded-full bg-black/5 blur-3xl"></div>
+              <div className="absolute -inset-8 rounded-full bg-orange-300/30 blur-3xl"></div>
 
               <Image
   src="/hero-image.webp"
@@ -62,7 +73,7 @@ export default function HomePage() {
   priority
   fetchPriority="high"
   sizes="(max-width: 768px) 90vw, 600px"
-  className="relative w-full h-auto object-contain"
+  className="relative w-full h-auto object-contain drop-shadow-2xl"
 />
             </div>
           </div>

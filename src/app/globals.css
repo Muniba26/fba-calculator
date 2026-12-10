@@ -66,10 +66,17 @@ button {
     background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 
-/* Hover “stand up” effect */
-a:hover,
+/* Gentle hover lift for buttons only (links stay still) */
 button:hover {
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #fed7aa;
 }
 
 /* Focus for keyboard users (important) */
