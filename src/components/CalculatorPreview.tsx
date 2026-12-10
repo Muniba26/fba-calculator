@@ -16,32 +16,43 @@ export default function CalculatorPreview() {
       return {
         valid: false,
         referralFee: 0,
+        referralRate: 0,
         fbaEstimate: 0,
         profit: 0,
         margin: 0,
+        roi: null,
       };
     }
 
-    // ✅ Preview-only estimates (not full Amazon fee logic)
-    // Referral fee estimate: 15% of selling price
-    const referralFee = price * 0.15;
+    // Preview assumptions match the full calculator's defaults so both
+    // tools agree: Health & Personal Care category, Standard parcel
+    // ≤ 0.25 kg. Users pick their exact category/size in the full tool.
+    const referralRate =
+      currency === "SAR"
+        ? price <= 50
+          ? 0.085
+          : 0.11
+        : price <= 50
+          ? 0.08
+          : 0.15;
+    const referralFee = Math.max(price * referralRate, 1);
 
-    // Simple FBA estimate (placeholder): depends on price bucket
-    // This is just to give users a "feel" on the homepage.
-    const fbaEstimate =
-      price < 50 ? 12 : price < 100 ? 15 : price < 200 ? 18 : 22;
+    const fbaEstimate = currency === "SAR" && price <= 25 ? 7.2 : 9.2;
 
     const profit = price - cost - referralFee - fbaEstimate;
     const margin = (profit / price) * 100;
+    const roi = cost > 0 ? (profit / cost) * 100 : null;
 
     return {
       valid: true,
       referralFee,
+      referralRate,
       fbaEstimate,
       profit,
       margin,
+      roi,
     };
-  }, [sellingPrice, productCost]);
+  }, [sellingPrice, productCost, currency]);
 
   const fmt = (n: number) => {
     if (!Number.isFinite(n)) return "-";
@@ -129,8 +140,9 @@ export default function CalculatorPreview() {
             </div>
 
             <div className="mt-4 text-xs text-gray-500">
-              * Preview uses simple estimates. Full calculator shows accurate
-              fee rules and detailed breakdown.
+              * Preview assumes Health &amp; Personal Care category and
+              Standard parcel ≤ 0.25 kg, same as the full calculator defaults.
+              Open the full calculator for your exact category and size.
             </div>
           </div>
 
@@ -144,8 +156,11 @@ export default function CalculatorPreview() {
               </div>
             ) : (
               <div className="mt-4 space-y-3">
-                <Row label="Estimated referral fee (15%)" value={fmt(result.referralFee)} />
-                <Row label="Estimated FBA fee (preview)" value={fmt(result.fbaEstimate)} />
+                <Row
+                  label={`Estimated referral fee (${(result.referralRate * 100).toFixed(1).replace(/\.0$/, "")}%)`}
+                  value={fmt(result.referralFee)}
+                />
+                <Row label="Estimated FBA fee (Standard parcel ≤ 0.25 kg)" value={fmt(result.fbaEstimate)} />
 
                 <div className="h-px bg-black/10 my-2" />
 
@@ -164,14 +179,33 @@ export default function CalculatorPreview() {
 
                 <div className="flex items-center justify-between">
                   <div className="text-sm text-gray-700">Estimated margin</div>
-                  <div className="text-sm font-medium text-gray-900">
+                  <div
+                    className={`text-sm font-medium ${
+                      result.margin >= 0 ? "text-gray-900" : "text-red-700"
+                    }`}
+                  >
                     {Number.isFinite(result.margin) ? result.margin.toFixed(1) : "-"}%
                   </div>
                 </div>
 
+                <div className="flex items-center justify-between">
+                  <div className="text-sm text-gray-700">Estimated ROI</div>
+                  <div
+                    className={`text-sm font-medium ${
+                      result.roi === null || result.roi >= 0
+                        ? "text-gray-900"
+                        : "text-red-700"
+                    }`}
+                  >
+                    {result.roi === null
+                      ? "add product cost"
+                      : `${result.roi.toFixed(1)}%`}
+                  </div>
+                </div>
+
                 <div className="mt-3 rounded-lg bg-black/5 border p-3 text-xs text-gray-700">
-                  For accurate UAE/KSA fee tiers, size/weight, storage, and
-                  category referral rules — open the full calculator.
+                  For your exact UAE/KSA category referral rules and
+                  size/weight fee tiers — open the full calculator.
                 </div>
               </div>
             )}

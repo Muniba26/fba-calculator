@@ -5,7 +5,7 @@ import CalculatorPreview from "@/components/CalculatorPreview";
 import HomeProductResearchSection from "@/components/HomeProductResearchSection";
 import HomeFaqSection from "@/components/HomeFaqSection";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Amazon FBA Calculator UAE 2026 | Free Profit & ROI Calculator",
   description:
     "Use our free Amazon FBA Calculator UAE to estimate Amazon.ae referral fees, FBA fees, profit margin and ROI in AED. Simple calculator for UAE and KSA sellers.",
@@ -19,44 +19,34 @@ export default function HomePage() {
           {/* TEXT */}
           <div className="max-w-xl">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
-  Amazon FBA Calculator UAE & KSA (2026) | Free Profit & ROI Tool
-</h1>
+              Amazon FBA profit calculator for UAE &amp; KSA sellers
+            </h1>
 
-            {/* SEO TEXT */}
             <p className="mt-4 text-gray-600">
-  "Free Amazon FBA calculator for UAE and Saudi sellers. Calculate Amazon fees, profit, ROI and margins instantly for UAE & KSA marketplaces"
-</p>
-
-            {/* ✅ CLICKABLE SEO LINE (TEXT ONLY, NO CARD) */}
-  <Link
-  href="/calculator"
-  className="block"
->
-  <h3 className="text-2xl font-bold text-neutral-900 underline hover:no-underline">
-    Free Amazon FBA Calculator for UAE & KSA Sellers
-  </h3>
-</Link>
+              Calculate Amazon referral fees, FBA fulfillment fees, net
+              profit, margin and ROI in seconds — before you buy inventory.
+            </p>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/calculator">
-                <button className="bg-black text-white px-6 py-3 rounded-full hover:opacity-90 transition">
-                  Calculate FBA Profit Now
-                </button>
+              <Link
+                href="/calculator"
+                className="bg-black text-white px-6 py-3 rounded-full hover:opacity-90 transition"
+              >
+                Calculate FBA Profit Now
               </Link>
 
-              <Link href="/guides">
-                <button className="bg-white text-gray-900 px-6 py-3 rounded-full border hover:bg-black/5 transition">
-                  Learn Amazon UAE & KSA Selling
-                </button>
+              <Link
+                href="/guides"
+                className="bg-white text-gray-900 px-6 py-3 rounded-full border hover:bg-black/5 transition"
+              >
+                Learn Amazon UAE &amp; KSA Selling
               </Link>
             </div>
 
-            <p className="mt-4 text-sm font-medium text-gray-700">
-  Free Amazon FBA calculator for UAE & KSA sellers
-</p>
-<p className="mt-2 text-sm text-gray-600">
-  Estimate fees, profit and ROI in seconds — no signup required.
-</p>
+            <p className="mt-4 text-sm text-gray-600">
+              Free, no signup required. Independent tool — not affiliated
+              with Amazon. Always confirm final fees in Seller Central.
+            </p>
           </div>
 
           {/* IMAGE */}
@@ -78,13 +68,13 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <HomeFaqSection />
+      {/* CALCULATOR PREVIEW */}
+      <CalculatorPreview />
 
       {/* HOOK SECTION */}
       <HomeProductResearchSection />
 
-      {/* CALCULATOR PREVIEW */}
-      <CalculatorPreview />
+      <HomeFaqSection />
       {/* HOMEPAGE SEO AUTHORITY SECTION */}
 <section className="mt-16 rounded-3xl bg-white p-6 md:p-10 shadow-sm border border-gray-100 space-y-8">
   <div>
