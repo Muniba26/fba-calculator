@@ -183,7 +183,7 @@ export const GUIDES: Guide[] = [
 
       <h2>How to Set Up Seller Central and Create Your First Amazon UAE Listing</h2>
 
-      <p>Once your account is approved, you'll have access to Seller Central — your command centre for everything Amazon-related. Inventory, orders, payments, advertising, account health — it all lives here. When you're ready to create your first product listing, read our detailed guide on <a href="/guides/how-to-list-optimize-products-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products on Amazon UAE</a> — it covers everything from writing your title to running social media ads.</p>
+      <p>Once your account is approved, you'll have access to Seller Central — your command centre for everything Amazon-related. Inventory, orders, payments, advertising, account health — it all lives here. When you're ready to create your first product listing, read our detailed guide on <a href="/blog/how-to-list-optimize-products-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products on Amazon UAE</a> — it covers everything from writing your title to running social media ads.</p>
       <h3>Do these immediately after approval:</h3>
       <ol>
         <li>Set your store name carefully — this is what customers see and is part of your brand identity from day one</li>
@@ -348,7 +348,7 @@ howToSteps: [
 
     <p>If you are starting from scratch and registering fresh on Amazon KSA, this guide walks you through every document, every step, and every requirement. Either way, by the end of this guide you will know exactly what to do next.</p>
 
-    <p>If you are still setting up your UAE side, read our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">complete Amazon UAE beginner guide</a>.</p>
+    <p>If you are still setting up your UAE side, read our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">complete Amazon UAE beginner guide</a>.</p>
 <figure style="margin:30px 0;">
   <img
     src="/articles/how-to-start-amazon-ksa-in-2026/documents.webp"
@@ -494,7 +494,7 @@ howToSteps: [
       <li>Once approved, log in to Seller Central and create your first listing.</li>
     </ol>
 
-    <p>After registration, your next priority is product selection. Read our <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">winning product research guide</a> before investing in stock.</p>
+    <p>After registration, your next priority is product selection. Read our <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">winning product research guide</a> before investing in stock.</p>
 
     <h2>Amazon UAE vs Amazon KSA for Sellers: Key Differences</h2>
 
@@ -515,13 +515,13 @@ howToSteps: [
       <li>The Saudi marketplace feels familiar, but CR and Iqama rules matter more.</li>
     </ol>
 
-    <p>If you are comparing marketplaces, read our <a href="/guides/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE comparison</a>.</p>
+    <p>If you are comparing marketplaces, read our <a href="/blog/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE comparison</a>.</p>
 
     <h2>Is Selling on Amazon KSA Worth It in 2026?</h2>
 
     <p>Amazon Saudi Arabia is a genuine opportunity in 2026. The market is large, growing, and less saturated than many global Amazon marketplaces. The key to a successful launch is preparation — have your documents ready, choose the right plan, and make sure every detail matches your supporting documents exactly.</p>
 
-    <p>After registration, continue with our <a href="/guides/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">supplier guide</a> and our <a href="/guides/how-to-run-ppc-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon PPC guide</a> to build your KSA launch properly.</p>
+    <p>After registration, continue with our <a href="/blog/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">supplier guide</a> and our <a href="/blog/how-to-run-ppc-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon PPC guide</a> to build your KSA launch properly.</p>
 
     <p><em>Based on the source document you provided for Amazon KSA 2026 setup and verification steps.</em></p>
 
@@ -604,7 +604,7 @@ howToSteps: [
 
       <p>From years of selling on Amazon UAE, I’ve learned that the product matters — but the listing decides whether the product gets seen and bought. A weak listing can ruin a strong product, while a well-optimized listing can outperform better products with poor presentation.</p>
 
-      <p>If you're new, read this together with our guide on <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE in 2026</a>.</p>
+      <p>If you're new, read this together with our guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE in 2026</a>.</p>
 
       <h2>What Amazon UAE Listing Optimization Actually Means</h2>
 
@@ -993,7 +993,7 @@ howToSteps: [
 
     <p>Sending your first FBA shipment feels complicated the first time. By your third or fourth shipment, it takes less than 30 minutes from start to finish. The key is getting the process right from the beginning — proper packaging, accurate labelling, and correct quantities declared. One rejected shipment early on is a lesson that costs you time and money. Follow the steps in this guide and you will avoid that entirely.</p>
 
-    <p>If you have not yet set up your Amazon UAE seller account, start with our complete guide on <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>. And if your listing is not yet fully optimized, read our <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> before sending your first shipment — a well-optimized listing means your inventory starts selling the moment it hits the warehouse.</p>
+    <p>If you have not yet set up your Amazon UAE seller account, start with our complete guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>. And if your listing is not yet fully optimized, read our <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> before sending your first shipment — a well-optimized listing means your inventory starts selling the moment it hits the warehouse.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -1261,7 +1261,7 @@ howToSteps: [
 
     <p>The sellers who rank and stay ranked are the ones who understand that Amazon is not a platform where you set something up and wait. It is a marketplace where consistent effort, smart strategy, and real customer satisfaction compound into lasting visibility.</p>
 
-    <p>If you are just starting out, read our complete guide on <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> first. Then follow our <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Listing & Optimization Guide</a> and our <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">FBA Warehouse Shipment Guide</a> before implementing the ranking strategies in this article. Each guide builds on the previous one.</p>
+    <p>If you are just starting out, read our complete guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> first. Then follow our <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Listing & Optimization Guide</a> and our <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">FBA Warehouse Shipment Guide</a> before implementing the ranking strategies in this article. Each guide builds on the previous one.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -1510,7 +1510,7 @@ If your product naturally sits around AED 50–55, consider pricing it at AED 49
 
     <p>The sellers who price for profit, not just for sales, are the ones who build sustainable businesses on Amazon UAE. Anyone can sell at a loss. Selling profitably while ranking well takes understanding — and that understanding starts with knowing your numbers.</p>
 
-    <p>Use our free <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon UAE Revenue Calculator</a> to calculate your exact margin at any price point. And if you are just starting your Amazon UAE journey, read our complete guide on <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> first.</p>
+    <p>Use our free <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon UAE Revenue Calculator</a> to calculate your exact margin at any price point. And if you are just starting your Amazon UAE journey, read our complete guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> first.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -1726,7 +1726,7 @@ howToSteps: [
 
     <p>Take your time on this decision. Research thoroughly, validate demand with real data, calculate your numbers honestly, and only commit to a product you can compete with confidently. The sellers who succeed on Amazon UAE are not the ones who move fastest — they are the ones who choose wisely from the start.</p>
 
-    <p>Once you have your product, follow our complete guide series: <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Your Product</a>, <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
+    <p>Once you have your product, follow our complete guide series: <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Your Product</a>, <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -1801,7 +1801,7 @@ howToSteps: [
 
     <p>This comparison covers traffic, ranking difficulty, fees, fulfillment, seller support, and profitability so you can choose the right marketplace based on your product and strategy.</p>
 
-    <p>Before reading this, if you haven't started selling yet, read our complete guide on <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products to Sell on Amazon UAE</a> and our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide first.</p>
+    <p>Before reading this, if you haven't started selling yet, read our complete guide on <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products to Sell on Amazon UAE</a> and our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide first.</p>
 
     <h2>Amazon UAE vs Noon UAE: Platform Overview</h2>
 
@@ -1978,7 +1978,7 @@ howToSteps: [
 
     <p>And if you are already on one platform and not yet on the other — add it now. The UAE e-commerce market is large enough for both platforms to grow simultaneously, and your competitors are already selling on both.</p>
 
-    <p>Read our complete guide series to master both platforms: <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
+    <p>Read our complete guide series to master both platforms: <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
 
     <p><em>— Written by a 4-year Brand Owner on Amazon UAE & Noon UAE</em></p>
 
@@ -2047,7 +2047,7 @@ howToSteps: [
 
     <p>Finding a reliable supplier for Amazon UAE is one of the most important steps in building a profitable product business. Your supplier directly affects your product quality, cost per unit, profit margin, and long-term success. In this guide, you will learn how to find suppliers for Amazon UAE using Alibaba, local Dubai markets, and proven sourcing strategies.</p>
 
-    <p>As a brand owner selling on both Amazon UAE and Noon UAE for 4 years, I have sourced products locally in Dubai and internationally through Alibaba. This guide explains exactly how to find, verify, and negotiate with suppliers for Amazon UAE step by step. Once you have your supplier sorted, read our <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a> guide and our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide to complete your launch preparation.</p>
+    <p>As a brand owner selling on both Amazon UAE and Noon UAE for 4 years, I have sourced products locally in Dubai and internationally through Alibaba. This guide explains exactly how to find, verify, and negotiate with suppliers for Amazon UAE step by step. Once you have your supplier sorted, read our <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a> guide and our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide to complete your launch preparation.</p>
 
     <h2>Private Label vs Reselling: Choosing Your Supplier Strategy</h2>
 
@@ -2236,7 +2236,7 @@ howToSteps: [
 
     <p>UAE-based sellers have a genuine advantage here. Access to Dragon Mart, Deira, Al Ras, and Yiwu Market Jebel Ali means you can source locally, inspect physically, and restock quickly — advantages that sellers in other countries simply do not have. Use them.</p>
 
-    <p>Once your sourcing is sorted, follow our complete selling guide series: <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
+    <p>Once your sourcing is sorted, follow our complete selling guide series: <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">How to Send Products to Amazon UAE Warehouse</a>, <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -2307,7 +2307,7 @@ howToSteps: [
 
     <p>Getting reviews on Amazon UAE is one of the most important factors for improving trust, conversion rate, and product ranking. In this guide, you will learn how to get reviews on Amazon UAE safely using proven strategies that follow Amazon’s policies.</p>
 
-    <p>Before reading this, make sure your listing is fully optimized — because a strong listing increases conversions and naturally leads to more reviews over time. Read our <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products on Amazon UAE</a> guide first. And if you are just starting out, our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide covers everything from account setup to your first live listing.</p>
+    <p>Before reading this, make sure your listing is fully optimized — because a strong listing increases conversions and naturally leads to more reviews over time. Read our <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products on Amazon UAE</a> guide first. And if you are just starting out, our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a> guide covers everything from account setup to your first live listing.</p>
 
     <h2>Do Reviews Really Matter on Amazon UAE?</h2>
 
@@ -2448,7 +2448,7 @@ Reviews come from sales. Focus on getting real customers first — reviews will 
 
     <p>For new sellers who are struggling to build initial reviews, this is an important strategic consideration. Launching on Noon first — or alongside Amazon — can help you build a review foundation faster, which then builds your confidence and provides learnings you can apply to your Amazon launch strategy.</p>
 
-    <p>Additionally, ranking on Noon UAE is easier than on Amazon UAE as we covered in our <a href="/guides/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE comparison guide</a>. The combination of easier ranking and better organic review rates makes Noon an excellent starting platform for building momentum before scaling on Amazon.</p>
+    <p>Additionally, ranking on Noon UAE is easier than on Amazon UAE as we covered in our <a href="/blog/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE comparison guide</a>. The combination of easier ranking and better organic review rates makes Noon an excellent starting platform for building momentum before scaling on Amazon.</p>
 
     <div style="border-left:4px solid #ea7c14;padding-left:18px;margin:22px 0;font-style:italic;">
       <strong style="color:#ea7c14;font-style:normal;">From experience:</strong>
@@ -2504,7 +2504,7 @@ Reviews come from sales. Focus on getting real customers first — reviews will 
 
     <p>The sellers who obsess over reviews at the expense of everything else miss the point. The sellers who build reviews as part of a complete, well-executed selling strategy are the ones who build lasting businesses on Amazon UAE.</p>
 
-    <p>For everything else in your selling journey, read our complete guide series: <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
+    <p>For everything else in your selling journey, read our complete guide series: <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, and <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -2576,7 +2576,7 @@ howToSteps: [
 
     <p>Amazon PPC (Pay-Per-Click) advertising is one of the most powerful ways to increase product visibility, drive targeted traffic, and generate sales on Amazon UAE. In this guide, you will learn how to run Amazon PPC campaigns in UAE step by step — from beginner setup to advanced optimization strategies.</p>
 
-    <p>Before running ads, make sure your listing is fully optimized — ads bring traffic but your listing converts it into sales. Read our <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> first. Also use our free <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon UAE Revenue Calculator</a> to ensure your margin can support advertising costs before you start spending.</p>
+    <p>Before running ads, make sure your listing is fully optimized — ads bring traffic but your listing converts it into sales. Read our <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> first. Also use our free <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon UAE Revenue Calculator</a> to ensure your margin can support advertising costs before you start spending.</p>
 
     <h2>What is Amazon PPC and How It Works in UAE</h2>
 
@@ -2769,7 +2769,7 @@ howToSteps: [
 
     <p>Start simple. Launch an automatic campaign with a reasonable daily budget. Review your data weekly. Graduate your best keywords to a manual campaign. Manage your ACoS against your margin. And be patient — the results build with every optimization cycle.</p>
 
-    <p>For everything else in your Amazon UAE selling journey, read our complete guide series: <a href="/guides/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE</a> <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>, and <a href="/guides/how-to-get-reviews-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Get Reviews on Amazon UAE</a>.</p>
+    <p>For everything else in your Amazon UAE selling journey, read our complete guide series: <a href="/blog/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE</a> <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a>, <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to List & Optimize Products</a>, <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>, and <a href="/blog/how-to-get-reviews-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Get Reviews on Amazon UAE</a>.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -2826,7 +2826,7 @@ howToSteps: [
 
     <p>Using social media to sell Amazon products is one of the fastest ways to increase traffic, sales, and ranking on Amazon UAE. In this guide, you will learn how to use social media platforms like TikTok, Instagram, Facebook, and Snapchat to drive external traffic and grow your Amazon business.</p>
 
-    <p>The UAE is one of the highest social media usage markets in the world. Platforms like Instagram, TikTok, Facebook, YouTube Shorts, and Snapchat have massive active audiences in the UAE and GCC region. Your buyers are already there — this guide shows you exactly how to reach them. Before implementing this strategy, make sure your listing is fully optimized to convert the traffic you send. Read our <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> first.</p>
+    <p>The UAE is one of the highest social media usage markets in the world. Platforms like Instagram, TikTok, Facebook, YouTube Shorts, and Snapchat have massive active audiences in the UAE and GCC region. Your buyers are already there — this guide shows you exactly how to reach them. Before implementing this strategy, make sure your listing is fully optimized to convert the traffic you send. Read our <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE Listing & Optimization Guide</a> first.</p>
 
     <h2>Why Social Media Helps You Rank on Amazon UAE</h2>
 
@@ -2989,7 +2989,7 @@ howToSteps: [
 
     <p>Start with one platform, get consistent, then add the next. Within 60 days of daily posting and rotating ads, you will see measurable external traffic flowing to your Amazon UAE listing — and your organic ranking will reflect it.</p>
 
-    <p>For everything else in your Amazon UAE journey, read our complete guide series: <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a> <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, <a href="/guides/how-to-run-ppc-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE PPC Ads Guide</a>, <a href="/guides/how-to-get-reviews-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Get Reviews on Amazon UAE</a>, and <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
+    <p>For everything else in your Amazon UAE journey, read our complete guide series: <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Find Winning Products</a> <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Rank Your Product</a>, <a href="/blog/how-to-run-ppc-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE PPC Ads Guide</a>, <a href="/blog/how-to-get-reviews-on-amazon-uae" style="color:#2563eb;text-decoration:underline;">How to Get Reviews on Amazon UAE</a>, and <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;">Amazon UAE Pricing Strategy</a>.</p>
 
     <p><em>— Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
 
@@ -3225,7 +3225,7 @@ howToSteps: [
 
     <p>What you'll find in the sections below are grounded, realistic figures drawn from the UAE market as it stands in 2026. No exaggerated promises, no vague ranges — just the kind of numbers you can actually build a plan around.</p>
 
-     <p>If you are still setting up your seller journey, start with our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">complete Amazon UAE beginner guide</a>, then use this budget guide to understand how much capital you need before launching.</p>
+     <p>If you are still setting up your seller journey, start with our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">complete Amazon UAE beginner guide</a>, then use this budget guide to understand how much capital you need before launching.</p>
       
     <h2>1. The Minimum Startup Budget — Testing the Waters Smartly</h2>
 
@@ -3253,7 +3253,7 @@ howToSteps: [
       />
     </figure>
 
-    <p>Before choosing your first product, read our <a href="/guides/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE product research guide</a> so you do not spend your startup budget on a weak or low-demand product.</p>
+    <p>Before choosing your first product, read our <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE product research guide</a> so you do not spend your startup budget on a weak or low-demand product.</p>
 
     <h2>2. The Serious Launch Budget — Building for Real Momentum</h2>
 
@@ -3299,7 +3299,7 @@ howToSteps: [
       />
     </figure>
 
-    <p>To understand Amazon’s platform charges properly, read our <a href="/guides/amazon-fba-fees-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE fees guide</a> before finalising your product price.</p>
+    <p>To understand Amazon’s platform charges properly, read our <a href="/blog/amazon-fba-fees-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE fees guide</a> before finalising your product price.</p>
 
 
     <h2>4. The Inventory Strategy That Smart Sellers Actually Use</h2>
@@ -3326,7 +3326,7 @@ howToSteps: [
       />
     </figure>
 
-    <p>Once your product and inventory plan are ready, follow our <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">Amazon warehouse shipment guide</a> to prepare stock correctly for FBA.</p>
+    <p>Once your product and inventory plan are ready, follow our <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">Amazon warehouse shipment guide</a> to prepare stock correctly for FBA.</p>
 
     <h2>5. A Real-World Profit Example</h2>
 
@@ -3368,7 +3368,7 @@ howToSteps: [
 
     <p>These principles aren't complicated, but they're genuinely what separates sellers who build sustainable businesses from those who burn through their budget and walk away frustrated.</p>
 
-    <p>If you are still at the beginning stage, first read our <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">Amazon UAE beginner guide</a>. Then use our <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon FBA Calculator UAE</a> to calculate referral fees, fulfillment fees, net profit, and margin before buying stock.</p>
+    <p>If you are still at the beginning stage, first read our <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">Amazon UAE beginner guide</a>. Then use our <a href="/calculator" style="color:#2563eb;text-decoration:underline;">Amazon FBA Calculator UAE</a> to calculate referral fees, fulfillment fees, net profit, and margin before buying stock.</p>
 
     <h2>Final Thoughts</h2>
 
@@ -3378,7 +3378,7 @@ howToSteps: [
 
     <p>Start lean. Learn from the data. Build something that lasts.</p>
 
-    <p>After planning your budget, your next steps should be <a href="/guides/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">finding a reliable supplier</a>, <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">optimizing your Amazon listing</a>, and building a clear launch strategy.</p>
+    <p>After planning your budget, your next steps should be <a href="/blog/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">finding a reliable supplier</a>, <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">optimizing your Amazon listing</a>, and building a clear launch strategy.</p>
 
    <p><em>Written by a 4-year Amazon UAE & Noon UAE Brand Owner</em></p>
    
@@ -3479,7 +3479,7 @@ howToSteps: [
 
     <p>But here is what nobody tells you upfront: the requirements are stricter than most people expect, and making even one mistake during registration can set you back by weeks. We contacted Amazon Selling Partner Support directly and asked them to spell out exactly what is needed. This guide is their official answer — every point directly from Amazon's own response.</p>
 
-    <p>If you are also new to the UAE marketplace, read this full <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">Amazon UAE beginner guide</a>.</p>
+    <p>If you are also new to the UAE marketplace, read this full <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">Amazon UAE beginner guide</a>.</p>
 
     <h2>Can Non-Residents Really Sell on Amazon UAE?</h2>
 
@@ -3553,7 +3553,7 @@ howToSteps: [
 
     <p>Free zone licenses are a popular choice for expat and overseas sellers and are often faster to obtain than a mainland license.</p>
 
-    <p>For comparison, you can also read <a href="/guides/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE</a>.</p>
+    <p>For comparison, you can also read <a href="/blog/amazon-uae-vs-noon-uae" style="color:#2563eb;text-decoration:underline;">Amazon UAE vs Noon UAE</a>.</p>
 
     <p>Amazon offers a Service Provider Network (SPN) to help sellers navigate both commercial license applications and VAT registration. If the process feels complex, Amazon's own SPN partners can assist you step by step.</p>
 
@@ -3600,7 +3600,7 @@ howToSteps: [
       <li>Step 7 — Set up your bank account for receiving payments</li>
     </ol>
 
-    <p>After registration, you will need to prepare products and suppliers. Read <a href="/guides/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to find suppliers for Amazon UAE</a>.</p>
+    <p>After registration, you will need to prepare products and suppliers. Read <a href="/blog/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to find suppliers for Amazon UAE</a>.</p>
 
     <h2>Professional or Individual Account — Which One Should You Choose?</h2>
 
@@ -3628,7 +3628,7 @@ howToSteps: [
       <li>Chargeable credit card — for account verification and fees</li>
     </ul>
 
-    <p>When your account is ready, learn <a href="/guides/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">how to send products to Amazon UAE warehouse</a>.</p>
+    <p>When your account is ready, learn <a href="/blog/how-to-send-products-amazon-warehouse" style="color:#2563eb;text-decoration:underline;">how to send products to Amazon UAE warehouse</a>.</p>
 
     <h2>The Verification Process: Do Not Underestimate It</h2>
 
@@ -3642,7 +3642,7 @@ howToSteps: [
 
     <p>One mismatch can trigger a review that delays everything. Do it right the first time. It is always faster than fixing it later.</p>
 
-    <p>After approval, focus on ranking and optimization. Read <a href="/guides/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to rank products on Amazon UAE</a> and <a href="/guides/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to optimize Amazon UAE listings</a>.</p>
+    <p>After approval, focus on ranking and optimization. Read <a href="/blog/how-to-rank-product-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to rank products on Amazon UAE</a> and <a href="/blog/how-to-optimize-listing-amazon-uae" style="color:#2563eb;text-decoration:underline;">how to optimize Amazon UAE listings</a>.</p>
 
     <p><em>All information in this article is sourced directly from Amazon Selling Partner Support. For the most current requirements, visit sell.amazon.ae or contact Amazon Seller Support directly.</em></p>
   `,
@@ -3726,7 +3726,7 @@ howToSteps: [
   <li><strong>Self-Ship:</strong> You manage storage, packing, courier delivery, tracking and customer delivery performance yourself.</li>
 </ul>
 
-<p>If you are still new to selling, read our beginner guide on <a href="/guides/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to start selling on Amazon UAE</a> before choosing your fulfillment method.</p>
+<p>If you are still new to selling, read our beginner guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to start selling on Amazon UAE</a> before choosing your fulfillment method.</p>
 
 <h2>Amazon FBA UAE 2026: Let Amazon Handle Fulfillment</h2>
 
@@ -3744,7 +3744,7 @@ howToSteps: [
   <li>Amazon ships the order and handles eligible customer service and returns.</li>
 </ol>
 
-<p>If you plan to use FBA, you should also read our guide on <a href="/guides/how-to-send-products-to-amazon-warehouse" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to send products to an Amazon warehouse</a>. It supports this topic perfectly.</p>
+<p>If you plan to use FBA, you should also read our guide on <a href="/blog/how-to-send-products-to-amazon-warehouse" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to send products to an Amazon warehouse</a>. It supports this topic perfectly.</p>
 
 <h3>Why FBA Can Help Conversions</h3>
 
@@ -3756,7 +3756,7 @@ howToSteps: [
 
 <p>FBA costs usually include referral fees, fulfillment fees and storage-related costs. Actual fees can vary by category, product size, product weight and Amazon’s latest fee updates.</p>
 
-<p>For a deeper breakdown, read our full guide on <a href="/guides/amazon-fba-fees-uae" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon FBA fees UAE</a>. That article is the best internal link for understanding fee structure before choosing FBA.</p>
+<p>For a deeper breakdown, read our full guide on <a href="/blog/amazon-fba-fees-uae" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon FBA fees UAE</a>. That article is the best internal link for understanding fee structure before choosing FBA.</p>
 
 <h3>Who Should Use FBA?</h3>
 
@@ -3899,7 +3899,7 @@ howToSteps: [
 
 <p><strong>Important:</strong> Fee examples should always be treated as estimates only. Actual Amazon fees depend on category, product size, weight, fulfillment method and Seller Central fee updates.</p>
 
-<p>Before finalizing a selling price, check your numbers with the <a href="/calculator" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon FBA profit calculator</a>. Also compare your pricing strategy with our guide on <a href="/guides/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon UAE price strategy</a>.</p>
+<p>Before finalizing a selling price, check your numbers with the <a href="/calculator" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon FBA profit calculator</a>. Also compare your pricing strategy with our guide on <a href="/blog/amazon-uae-price-strategy" style="color:#2563eb;text-decoration:underline;font-weight:600;">Amazon UAE price strategy</a>.</p>
 
 <h2>How to Choose the Right Fulfillment Model</h2>
 
@@ -3952,7 +3952,7 @@ howToSteps: [
   <li><strong>Not checking profit before launch:</strong> Always calculate profit before ordering stock or changing fulfillment method.</li>
 </ul>
 
-<p>If you are still researching products, read our guide on <a href="/guides/how-to-find-winning-product-amazon-uae" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to find winning products for Amazon UAE</a>. Product selection and fulfillment method should be planned together.</p>
+<p>If you are still researching products, read our guide on <a href="/blog/how-to-find-winning-products-for-amazon-uae" style="color:#2563eb;text-decoration:underline;font-weight:600;">how to find winning products for Amazon UAE</a>. Product selection and fulfillment method should be planned together.</p>
 
 <h2>Hybrid Fulfillment Strategy for Growing Sellers</h2>
 
@@ -4124,7 +4124,7 @@ howToSteps: [
 
     <p>
       Before opening your seller account, review our complete guide on
-      <a href="/guides/how-to-start-amazon-uae-2026">
+      <a href="/blog/how-to-start-amazon-uae-2026">
         how to start selling on Amazon UAE in 2026
       </a>.
       It explains the broader setup process, including licensing, banking,
@@ -4204,7 +4204,7 @@ howToSteps: [
 
     <p>
       Overseas founders should read our detailed guide for
-      <a href="/guides/how-expats-can-open-amazon-uae-seller-account">
+      <a href="/blog/how-expats-can-open-amazon-uae-seller-account">
         expats and non-resident Amazon UAE sellers
       </a>
       before relying on the resident-business threshold.
@@ -4242,11 +4242,11 @@ howToSteps: [
     <p>
       This is why the product price, VAT position, Amazon fees, and landed cost
       should be reviewed together. Start with our
-      <a href="/guides/amazon-fba-fees-uae">
+      <a href="/blog/amazon-fba-fees-uae">
         complete Amazon FBA fees UAE breakdown
       </a>,
       then use the
-      <a href="/guides/amazon-uae-price-strategy">
+      <a href="/blog/amazon-uae-price-strategy">
         Amazon UAE pricing strategy guide
       </a>
       to build a selling price that protects your margin.
@@ -4290,7 +4290,7 @@ howToSteps: [
       When comparing suppliers, include product cost, freight, insurance,
       customs-related charges, import VAT, inspection, labelling, and delivery
       to the fulfilment location. Our guide on
-      <a href="/guides/how-to-find-supplier-for-amazon-uae">
+      <a href="/blog/how-to-find-supplier-for-amazon-uae">
         finding a supplier for Amazon UAE
       </a>
       explains how to evaluate suppliers and negotiate the true landed cost.
@@ -4299,7 +4299,7 @@ howToSteps: [
     <p>
       Once stock is ready, follow the correct preparation and delivery process
       in our guide on
-      <a href="/guides/how-to-send-products-amazon-warehouse">
+      <a href="/blog/how-to-send-products-amazon-warehouse">
         how to send products to an Amazon warehouse in the UAE
       </a>.
     </p>
@@ -4483,7 +4483,7 @@ howToSteps: [
 
     <p>
       Build enough margin into your launch budget by reviewing our
-      <a href="/guides/amazon-uae-startup-budget-2026">
+      <a href="/blog/amazon-uae-startup-budget-2026">
         Amazon UAE startup budget for 2026
       </a>
       before committing to inventory.
@@ -4666,7 +4666,7 @@ howToSteps: [
     <p>
       Your fulfilment model also changes the fee and cash-flow structure. Read
       our comparison of
-      <a href="/guides/amazon-fba-vs-easy-ship-self-ship-uae">
+      <a href="/blog/amazon-fba-vs-easy-ship-self-ship-uae">
         Amazon FBA, Easy Ship, and Self-Ship in the UAE
       </a>
       before finalising the cost model.
@@ -4683,13 +4683,13 @@ howToSteps: [
 
     <p>
       Begin with the
-      <a href="/guides/how-to-start-amazon-uae-2026">
+      <a href="/blog/how-to-start-amazon-uae-2026">
         Amazon UAE seller setup guide
       </a>,
       calculate your expected fees with the
       <a href="/calculator">free Amazon FBA Calculator UAE</a>,
       and explore our
-      <a href="/guides">complete Amazon UAE and KSA seller guides</a>
+      <a href="/blog">complete Amazon UAE and KSA seller guides</a>
       for product research, sourcing, pricing, fulfilment, reviews, PPC, and
       marketplace growth.
     </p>

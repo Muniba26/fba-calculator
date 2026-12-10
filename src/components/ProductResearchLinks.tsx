@@ -2,48 +2,49 @@ import Link from "next/link";
 
 const researchPages = [
   {
-    title: "How to Find Winning Products",
-    href: "/product-research/how-to-find-winning-products",
+    title: "How to Find Winning Products for Amazon UAE",
+    href: "/blog/how-to-find-winning-products-for-amazon-uae",
     description:
       "Practical rules to identify profitable Amazon products before investing.",
   },
   {
-    title: "How to Find High Sale Products in Amazon UAE",
-    href: "/product-research/how-to-find-high-sale-products-amazon-uae",
+    title: "How to Find a Supplier for Amazon UAE",
+    href: "/blog/how-to-find-supplier-for-amazon-uae",
     description:
-      "Identify categories with strong demand and stable sales patterns.",
+      "Find reliable suppliers with Alibaba sourcing, negotiation and quality checks.",
   },
   {
-    title: "How to Find Most Sold Products on Amazon UAE",
-    href: "/product-research/how-to-find-most-sell-products-amazon-uae",
+    title: "Amazon UAE Price Strategy",
+    href: "/blog/amazon-uae-price-strategy",
     description:
-      "Learn how to analyze top-selling items without falling into saturated niches.",
+      "Build a profitable pricing strategy that survives Amazon fees and competition.",
   },
   {
-    title: "How to Check Product Demand on Amazon UAE",
-    href: "/product-research/how-to-check-product-demand-amazon-uae",
+    title: "Amazon FBA Fees UAE (2026)",
+    href: "/blog/amazon-fba-fees-uae",
     description:
-      "Learn how to validate buyer demand before investing in stock for Amazon UAE.",
+      "Complete breakdown of referral, fulfillment, storage and hidden costs.",
   },
   {
-    title: "How to Avoid Bad Products on Amazon UAE",
-    href: "/product-research/how-to-avoid-bad-products-amazon-uae",
+    title: "How to Run PPC on Amazon UAE",
+    href: "/blog/how-to-run-ppc-amazon-uae",
     description:
-      "Avoid common beginner mistakes by filtering out weak product ideas early.",
+      "Run Amazon PPC campaigns in UAE to increase visibility, traffic and sales.",
   },
   {
-    title: "How to Choose Profitable Products on Amazon UAE",
-    href: "/product-research/how-to-choose-profitable-products-amazon-uae",
+    title: "Amazon UAE Startup Budget 2026",
+    href: "/blog/amazon-uae-startup-budget-2026",
     description:
-      "Use margin-based thinking to select products that can stay profitable after Amazon fees.",
+      "Realistic startup costs, inventory, PPC, hidden expenses and profit planning.",
   },
 ];
+
 
 export default function ProductResearchLinks() {
   return (
     <section className="mt-14">
       <h2 className="text-2xl font-bold text-neutral-900 mb-6">
-        Product Research Guides for Amazon UAE
+        Product Research Blog Articles for Amazon UAE
       </h2>
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
@@ -69,10 +70,10 @@ export default function ProductResearchLinks() {
         </p>
 
         <Link
-          href="/guides"
+          href="/blog"
           className="inline-flex items-center justify-center rounded-full bg-black px-8 py-4 text-white font-semibold hover:opacity-90 transition"
         >
-          Browse Guides
+          Browse Blog
         </Link>
       </div>
     </section>

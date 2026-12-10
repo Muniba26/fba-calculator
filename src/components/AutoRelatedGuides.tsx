@@ -16,7 +16,7 @@ export default function AutoRelatedGuides({
 
   return (
     <section className="mt-14 rounded-2xl border border-neutral-200 bg-white p-6">
-      <h2 className="text-2xl font-bold text-neutral-900">Related Guides</h2>
+      <h2 className="text-2xl font-bold text-neutral-900">Related Blog Articles</h2>
 
       <div className="mt-5 grid gap-4 md:grid-cols-2">
         {relatedGuides.map((guide) => (

@@ -1,159 +1,50 @@
-export default function sitemap() {
-  return [
-    {
-      url: "https://www.fbacalculatoruae.com",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/calculator",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/about",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/contact",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/privacy",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/terms",
-      lastModified: new Date(),
-    },
+import type { MetadataRoute } from "next";
+import { GUIDES } from "@/lib/guides";
 
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-start-amazon-uae-2026",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-optimize-listing-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-send-products-amazon-warehouse",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-rank-product-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/amazon-uae-price-strategy",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-find-winning-products-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/amazon-uae-vs-noon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-find-supplier-for-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-get-reviews-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/blog/how-to-use-social-media-for-product-sell",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/start-selling/how-to-start-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/start-selling/how-to-start-amazon-uae-in-2026",
-      lastModified: new Date(),
-    },
+const BASE = "https://www.fbacalculatoruae.com";
 
-    {
-      url: "https://www.fbacalculatoruae.com/product-research/how-to-find-winning-products",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/product-research/how-to-find-high-sale-products-amazon-uae",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/product-research/how-to-find-most-sell-products-amazon-uae",
-      lastModified: new Date(),
-    },
+const FEE_CATEGORIES = [
+  "electronics",
+  "books",
+  "fashion",
+  "beauty",
+  "toys",
+  "home",
+  "kitchen",
+  "baby",
+  "pet",
+  "sports",
+  "office",
+  "tools",
+  "grocery",
+  "personal-care",
+  "automotive",
+];
 
-    {
-      url: "https://www.fbacalculatoruae.com/fees/electronics",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/books",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/fashion",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/beauty",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/toys",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/home",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/kitchen",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/baby",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/pet",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/sports",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/office",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/tools",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/grocery",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/personal-care",
-      lastModified: new Date(),
-    },
-    {
-      url: "https://www.fbacalculatoruae.com/fees/automotive",
-      lastModified: new Date(),
-    },
-     {
-      url: "https://www.fbacalculatoruae.com/blog/amazon-uae-vat-corporate-tax-2026-guide",
-      lastModified: new Date(),
-    },
-  ];
+export default function sitemap(): MetadataRoute.Sitemap {
+  const staticPages = [
+    "",
+    "/calculator",
+    "/blog",
+    "/about",
+    "/contact",
+    "/privacy",
+    "/terms",
+  ].map((path) => ({
+    url: `${BASE}${path}`,
+    lastModified: new Date(),
+  }));
+
+  // Blog is the single home for articles; every article is listed once.
+  const blogArticles = GUIDES.map((guide) => ({
+    url: `${BASE}/blog/${guide.slug}`,
+    lastModified: new Date(),
+  }));
+
+  const feePages = FEE_CATEGORIES.map((category) => ({
+    url: `${BASE}/fees/${category}`,
+    lastModified: new Date(),
+  }));
+
+  return [...staticPages, ...blogArticles, ...feePages];
 }

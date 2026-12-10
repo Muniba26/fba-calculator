@@ -104,7 +104,7 @@ export default function RootLayout({
       url: "https://www.fbacalculatoruae.com",
       potentialAction: {
         "@type": "SearchAction",
-        target: "https://www.fbacalculatoruae.com/guides?query={search_term_string}",
+        target: "https://www.fbacalculatoruae.com/blog?query={search_term_string}",
         "query-input": "required name=search_term_string",
       },
     }),
