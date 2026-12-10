@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function SiteFooter() {
   return (
     <footer className="w-full bg-white border-t border-orange-100 text-gray-700">
-      <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div className="max-w-6xl mx-auto px-6 py-3 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
 
         {/* Left side */}
         <div>
