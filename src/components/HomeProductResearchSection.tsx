@@ -2,24 +2,25 @@ import Link from "next/link";
 
 const researchPages = [
   {
-    title: "How to Find Winning Products",
-    href: "/product-research/how-to-find-winning-products",
+    title: "How to Find Winning Products for Amazon UAE",
+    href: "/blog/how-to-find-winning-products-for-amazon-uae",
     description:
       "Practical rules to identify profitable Amazon products before investing.",
   },
   {
-    title: "How to Find High Sale Products in Amazon UAE",
-    href: "/product-research/how-to-find-high-sale-products-amazon-uae",
+    title: "How to Find a Supplier for Amazon UAE",
+    href: "/blog/how-to-find-supplier-for-amazon-uae",
     description:
-      "Identify categories with strong demand and stable sales patterns.",
+      "Find reliable suppliers with Alibaba sourcing, negotiation and quality checks.",
   },
   {
-    title: "How to Find Most Sold Products on Amazon UAE",
-    href: "/product-research/how-to-find-most-sell-products-amazon-uae",
+    title: "Amazon UAE Price Strategy",
+    href: "/blog/amazon-uae-price-strategy",
     description:
-      "Learn how to analyze top-selling items without falling into saturated niches.",
+      "Build a profitable pricing strategy that survives Amazon fees and competition.",
   },
 ];
+
 
 export default function HomeProductResearchSection() {
   return (
@@ -29,7 +30,7 @@ export default function HomeProductResearchSection() {
       </p>
 
       <h2 className="text-3xl font-bold text-neutral-900 mb-3">
-        Popular Amazon Product Research Guides
+        Popular Amazon Product Research Blog Articles
       </h2>
 
       <p className="text-neutral-700 mb-8 max-w-4xl text-base md:text-lg">
@@ -60,10 +61,10 @@ export default function HomeProductResearchSection() {
         </p>
 
         <Link
-          href="/guides"
+          href="/blog"
           className="inline-flex items-center justify-center rounded-full bg-black px-8 py-4 text-white font-semibold hover:opacity-90 transition"
         >
-          View All Guides
+          View All Blog Articles
         </Link>
       </div>
     </section>

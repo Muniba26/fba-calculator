@@ -36,10 +36,10 @@ export default function HomePage() {
               </Link>
 
               <Link
-                href="/guides"
+                href="/blog"
                 className="bg-white text-gray-900 px-6 py-3 rounded-full border hover:bg-black/5 transition"
               >
-                Learn Amazon UAE &amp; KSA Selling
+                Read the Blog: Amazon UAE &amp; KSA Selling
               </Link>
             </div>
 

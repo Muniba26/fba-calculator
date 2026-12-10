@@ -6,7 +6,7 @@ export default function RelatedGuides({ currentSlug }: { currentSlug: string }) 
 
   return (
     <section className="mt-16">
-      <h2 className="text-2xl font-bold mb-6">Related Amazon FBA Guides</h2>
+      <h2 className="text-2xl font-bold mb-6">Related Blog Articles</h2>
 
       <div className="grid gap-6 md:grid-cols-3">
         {related.map((guide) => (
