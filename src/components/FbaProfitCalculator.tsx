@@ -1114,9 +1114,16 @@ export default function FbaProfitCalculator() {
             </p>
             <div className="mt-4 space-y-3">
               {smartPrices.map((item) => (
-                <div
+                <button
+                  type="button"
                   key={item.name}
-                  className="rounded-2xl border border-orange-200 bg-white px-4 py-4"
+                  onClick={() => {
+                    if ("price" in item && item.price) {
+                      setSellingPriceInput(item.price.toFixed(2));
+                    }
+                  }}
+                  className="w-full rounded-2xl border border-orange-200 bg-white px-4 py-4 text-left transition hover:border-orange-400 hover:shadow-sm"
+                  title="Tap to use this price in the calculator"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <span className="font-semibold text-neutral-800">
@@ -1135,7 +1142,10 @@ export default function FbaProfitCalculator() {
                       per unit
                     </p>
                   ) : null}
-                </div>
+                  <p className="mt-2 text-xs font-semibold text-orange-700">
+                    Tap this card to use this price ↑
+                  </p>
+                </button>
               ))}
             </div>
             <p className="mt-3 text-xs leading-relaxed text-neutral-500">
