@@ -32,7 +32,7 @@ export const GUIDES: Guide[] = [
   seoTitle: "Amazon UAE Fees December 2026 Update | New FBA Fees Above AED 50",
   seoDescription: "Amazon.ae December 2026 fee update explained: new FBA column above AED 50, referral changes for PC, Toys, Small Appliances and Watches, with real profit examples.",
   ogImage: "/og/amazon-fba-fees-uae.png",
-  heroImage: "/articles/amazon-uae-fees-december-2026-update/fees-december-2026-hero.webp",
+  heroImage: "/articles/amazon-uae-fees-december-2026-update/fees-december-2026-hero.svg",
   updatedAt: "December 2026",
   relatedSlugs: [
   "amazon-fba-fees-uae",
@@ -58,7 +58,7 @@ export const GUIDES: Guide[] = [
 
       
       <figure style="margin:30px 0;">
-        <img src="/articles/amazon-uae-fees-december-2026-update/fba-fee-columns.webp" alt="Amazon UAE FBA fee price columns AED 25, AED 50 and above AED 50" style="width:100%;height:auto;border-radius:16px;" />
+        <img src="/articles/amazon-uae-fees-december-2026-update/fba-fee-columns.svg" alt="Amazon UAE FBA fee price columns AED 25, AED 50 and above AED 50" style="width:100%;height:auto;border-radius:16px;" />
         <figcaption style="margin-top:8px;font-size:14px;color:#6b7280;">Amazon UAE now has three FBA fee price columns — the new higher column starts above AED 50.</figcaption>
       </figure>
 
@@ -99,7 +99,7 @@ export const GUIDES: Guide[] = [
 
       
       <figure style="margin:30px 0;">
-        <img src="/articles/amazon-uae-fees-december-2026-update/seller-profit-check.webp" alt="Amazon UAE seller checking product profit with a calculator" style="width:100%;height:auto;border-radius:16px;" />
+        <img src="/articles/amazon-uae-fees-december-2026-update/seller-profit-check.svg" alt="Amazon UAE seller checking product profit with a calculator" style="width:100%;height:auto;border-radius:16px;" />
         <figcaption style="margin-top:8px;font-size:14px;color:#6b7280;">Recheck every product priced above AED 50 with the December 2026 fees before reordering stock.</figcaption>
       </figure>
 
