@@ -26,6 +26,103 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+  slug: "amazon-uae-fees-december-2026-update",
+  title: "Amazon UAE Fees December 2026: What Changed Above AED 50",
+  excerpt: "Amazon.ae changed FBA and referral fees on 1 December 2026. Here is exactly what changed, who pays more, and how to price your product safely.",
+  seoTitle: "Amazon UAE Fees December 2026 Update | New FBA Fees Above AED 50",
+  seoDescription: "Amazon.ae December 2026 fee update explained: new FBA column above AED 50, referral changes for PC, Toys, Small Appliances and Watches, with real profit examples.",
+  ogImage: "/og/amazon-fba-fees-uae.png",
+  heroImage: "/articles/amazon-uae-fees-december-2026-update/fees-december-2026-hero.svg",
+  updatedAt: "December 2026",
+  relatedSlugs: [
+  "amazon-fba-fees-uae",
+  "amazon-uae-price-strategy",
+  "how-to-start-amazon-uae-2026",
+],
+    contentHtml: `
+      <p>On <strong>1 December 2026</strong>, Amazon.ae quietly changed its seller fees. Many UAE sellers only noticed when their profit suddenly dropped on products priced above AED 50. This guide explains exactly what changed, which products now cost more to sell, and how to check your real profit before you buy more stock.</p>
+
+      <p>We checked these numbers on 10 December 2026 against Amazon's official pricing pages and updated our free <a href="/calculator" style="color:#ea7c14;text-decoration:underline;font-weight:600;">Amazon FBA profit calculator for UAE &amp; KSA</a> with the new rates, so every example below matches the calculator.</p>
+
+      <h2>The Biggest Change: A New FBA Fee Column Above AED 50</h2>
+
+      <p>Before December 2026, Amazon UAE FBA fulfilment fees had two price columns: items priced AED 25 or less, and items priced above AED 25. Now there are <strong>three columns</strong>:</p>
+
+      <ul>
+        <li><strong>AED 25 or less</strong> — unchanged, lowest FBA fees</li>
+        <li><strong>Above AED 25 up to AED 50</strong> — unchanged</li>
+        <li><strong>Above AED 50</strong> — new, higher FBA fees (about AED 1 to AED 5 more per unit depending on size and weight)</li>
+      </ul>
+
+      <p>For a standard parcel up to 0.25 kg, the FBA fee is AED 7.20 at AED 25 or less, AED 9.20 between AED 25 and AED 50, and now <strong>AED 10.20 above AED 50</strong>. Bigger and heavier products see bigger increases, so oversize sellers should recheck every product priced above AED 50.</p>
+
+      
+      <figure style="margin:30px 0;">
+        <img src="/articles/amazon-uae-fees-december-2026-update/fba-fee-columns.svg" alt="Amazon UAE FBA fee price columns AED 25, AED 50 and above AED 50" style="width:100%;height:auto;border-radius:16px;" />
+        <figcaption style="margin-top:8px;font-size:14px;color:#6b7280;">Amazon UAE now has three FBA fee price columns — the new higher column starts above AED 50.</figcaption>
+      </figure>
+
+      <h2>Referral Fee Changes From 1 December 2026</h2>
+
+      <p>Four categories also changed their referral fee percentage:</p>
+
+      <ul>
+        <li><strong>Personal Computers:</strong> 6% → <strong>6.5%</strong></li>
+        <li><strong>Small Appliances:</strong> 13% → <strong>14%</strong></li>
+        <li><strong>Toys:</strong> 14% → <strong>15%</strong></li>
+        <li><strong>Watches:</strong> 15% up to AED 5,000 → <strong>16%</strong>, and only <strong>3%</strong> on the part above AED 5,000</li>
+      </ul>
+
+      <p>Most other categories stayed the same. For example, Health &amp; Personal Care is still 8% up to AED 50 and 15% above AED 50, with a minimum referral fee of AED 1. Grocery and Pet Products still have no minimum referral fee.</p>
+
+      <h2>Real Example: Why Profit Drops Just Above AED 50</h2>
+
+      <p>Take a Health &amp; Personal Care product, standard parcel up to 0.25 kg, product cost AED 12:</p>
+
+      <ul>
+        <li>At <strong>AED 50</strong>: referral fee 8% = AED 4.00, FBA fee AED 9.20. Amazon fees total AED 13.20.</li>
+        <li>At <strong>AED 51</strong>: referral fee jumps to 15% = AED 7.65, and the new FBA column applies: AED 10.20. Amazon fees total AED 17.85.</li>
+      </ul>
+
+      <p>You raised your price by AED 1, but Amazon fees rose by AED 4.65. This is Amazon's rule, not a calculator bug — and it is exactly why pricing just above a threshold can destroy your margin if you do not calculate first.</p>
+
+      <h2>What Smart Sellers Should Do Now</h2>
+
+      <ol>
+        <li><strong>Recheck every product priced above AED 50</strong> with the new FBA column before reordering stock.</li>
+        <li><strong>Watch the AED 50 threshold.</strong> Sometimes AED 49.99 earns more profit than AED 54.99 after fees.</li>
+        <li><strong>Start low, grow smart.</strong> Many experienced sellers price low at first to make space in the market and collect reviews, then raise the price as trust grows. Our calculator's new <strong>Smart Starting Price</strong> tool shows you a market-entry price, a healthy-profit price, and a premium price automatically from your costs.</li>
+        <li><strong>Remember VAT.</strong> Amazon fees exclude VAT (5% in the UAE), and storage and returns are extra. Always confirm final fees in Seller Central.</li>
+      </ol>
+
+      <p>Saudi Arabia sellers: Amazon.sa fees did not change in December 2026. Saudi FBA still uses two price columns (SAR 25 or less, and above SAR 25), and our calculator keeps UAE and KSA calculations separate because the marketplaces price differently.</p>
+
+      
+      <figure style="margin:30px 0;">
+        <img src="/articles/amazon-uae-fees-december-2026-update/seller-profit-check.svg" alt="Amazon UAE seller checking product profit with a calculator" style="width:100%;height:auto;border-radius:16px;" />
+        <figcaption style="margin-top:8px;font-size:14px;color:#6b7280;">Recheck every product priced above AED 50 with the December 2026 fees before reordering stock.</figcaption>
+      </figure>
+
+      <h2>Check Your Product in Seconds</h2>
+
+      <p>Enter your selling price, product cost, shipping and PPC in our free <a href="/calculator" style="color:#ea7c14;text-decoration:underline;font-weight:600;">FBA profit calculator</a> and you will see net profit, margin, ROI and your three Smart Starting Prices instantly — using the December 2026 fees. No signup needed.</p>
+    `,
+    faq: [
+      {
+        question: "What changed in Amazon UAE fees in December 2026?",
+        answer: "From 1 December 2026, Amazon.ae added a higher FBA fulfilment fee column for items priced above AED 50, and changed referral fees for Personal Computers (6.5%), Small Appliances (14%), Toys (15%) and Watches (16% up to AED 5,000, 3% above).",
+      },
+      {
+        question: "Did Amazon Saudi Arabia fees change in December 2026?",
+        answer: "No. Amazon.sa referral and FBA fees stayed the same, with two FBA price columns: SAR 25 or less, and above SAR 25.",
+      },
+      {
+        question: "Why is my profit lower at AED 51 than at AED 50?",
+        answer: "Because two thresholds cross at AED 50: many categories jump from 8% to 15% referral fee, and the new higher FBA fee column starts above AED 50. Together they can cost several dirhams more per unit.",
+      },
+    ],
+  },
+  {
   slug: "how-to-start-amazon-uae-2026",
   title: "How to Start Selling on Amazon UAE in 2026",
   excerpt: "Step-by-step beginner guide to start selling on Amazon UAE legally and correctly in 2026.",
