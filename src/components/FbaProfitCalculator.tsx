@@ -687,6 +687,44 @@ function getFulfillmentFee(
   return table[tier]?.[weight] ?? 0;
 }
 
+function profitAtPrice(
+  market: Market,
+  category: Category,
+  price: number,
+  tier: Tier,
+  weight: string,
+  investedCost: number
+) {
+  const referral =
+    market === "SAR"
+      ? getSaudiReferral(category, price)
+      : getUaeReferral(category, price);
+  const fulfillmentFee = getFulfillmentFee(market, price, tier, weight);
+  return price - referral.fee - fulfillmentFee - investedCost;
+}
+
+// Lowest price (to the nearest 5 fils/halalas) that reaches a target margin.
+// Scans upward because Amazon fee % and FBA bands jump at price thresholds,
+// so profit does not rise smoothly with price.
+function findPriceForMargin(
+  market: Market,
+  category: Category,
+  tier: Tier,
+  weight: string,
+  investedCost: number,
+  targetMarginPercent: number
+) {
+  if (investedCost <= 0) return null;
+  const maxPrice = Math.max(2000, investedCost * 30);
+  for (let price = 1; price <= maxPrice; price += 0.05) {
+    const profit = profitAtPrice(market, category, price, tier, weight, investedCost);
+    if ((profit / price) * 100 >= targetMarginPercent) {
+      return { price: Math.round(price * 100) / 100, profit };
+    }
+  }
+  return null;
+}
+
 function formatMoney(value: number, market: Market) {
   const symbol = market === "AED" ? "AED" : "SAR";
   return `${symbol} ${value.toFixed(2)}`;
@@ -763,6 +801,30 @@ export default function FbaProfitCalculator() {
     tier,
     effectiveWeight,
   ]);
+
+  const smartPrices = useMemo(() => {
+    const investedCost = productCost + shippingCost + ppcCost;
+    return [
+      {
+        name: "Market-entry price",
+        target: 0,
+        note: "Covers all your costs. Use a low starting price like this to make space in the market and collect your first reviews.",
+        ...findPriceForMargin(market, category, tier, effectiveWeight, investedCost, 0),
+      },
+      {
+        name: "Healthy profit price",
+        target: 20,
+        note: "About 20% margin. A comfortable price once your listing is established and reviews are coming in.",
+        ...findPriceForMargin(market, category, tier, effectiveWeight, investedCost, 20),
+      },
+      {
+        name: "Premium price",
+        target: 35,
+        note: "About 35% margin. For when your brand is strong and customers trust your product quality.",
+        ...findPriceForMargin(market, category, tier, effectiveWeight, investedCost, 35),
+      },
+    ];
+  }, [market, category, tier, effectiveWeight, productCost, shippingCost, ppcCost]);
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-10">
@@ -1038,6 +1100,49 @@ export default function FbaProfitCalculator() {
                 {formatMoney(result.totalCosts, market)}
               </span>
             </div>
+          </div>
+
+
+          <div className="mt-6 rounded-3xl border border-orange-200 bg-orange-50 p-5">
+            <h3 className="text-lg font-bold text-neutral-900">
+              Smart Starting Price
+            </h3>
+            <p className="mt-1 text-sm text-neutral-600">
+              Three smart prices for your product, using your costs above.
+              Start low to make space in the market, then raise your price as
+              reviews and trust grow.
+            </p>
+            <div className="mt-4 space-y-3">
+              {smartPrices.map((item) => (
+                <div
+                  key={item.name}
+                  className="rounded-2xl border border-orange-200 bg-white px-4 py-4"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-semibold text-neutral-800">
+                      {item.name}
+                    </span>
+                    <span className="text-lg font-bold text-orange-700">
+                      {"price" in item && item.price
+                        ? formatMoney(item.price, market)
+                        : "Add product cost"}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-sm text-neutral-600">{item.note}</p>
+                  {"profit" in item && item.profit !== undefined ? (
+                    <p className="mt-1 text-xs text-neutral-500">
+                      Profit at this price: {formatMoney(item.profit, market)}{" "}
+                      per unit
+                    </p>
+                  ) : null}
+                </div>
+              ))}
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-neutral-500">
+              Prices use the same verified Amazon fees as the calculator
+              above, including fee changes at price thresholds. VAT, storage
+              and returns are not included.
+            </p>
           </div>
 
           <p className="mt-4 text-xs leading-relaxed text-neutral-500">
