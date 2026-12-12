@@ -31,7 +31,7 @@ export const GUIDES: Guide[] = [
   excerpt: "Amazon.ae changed FBA and referral fees on 1 December 2026. Here is exactly what changed, who pays more, and how to price your product safely.",
   seoTitle: "Amazon UAE Fees December 2026 Update | New FBA Fees Above AED 50",
   seoDescription: "Amazon.ae December 2026 fee update explained: new FBA column above AED 50, referral changes for PC, Toys, Small Appliances and Watches, with real profit examples.",
-  ogImage: "/og/amazon-fba-fees-uae.png",
+  ogImage: "/og/amazon-uae-fees-december-2026-update-og.png",
   heroImage: "/articles/amazon-uae-fees-december-2026-update/fees-december-2026-hero.svg",
   updatedAt: "December 2026",
   relatedSlugs: [
