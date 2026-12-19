@@ -8,7 +8,10 @@ export default function TopBar() {
   const pathname = usePathname();
 
   const navItem = (href: string, label: string) => {
-    const isActive = pathname === href;
+    const isActive =
+      href === "/"
+        ? pathname === "/"
+        : pathname === href || pathname.startsWith(`${href}/`);
     return (
       <Link
         href={href}
@@ -45,6 +48,7 @@ ${
         {/* Navigation */}
         <nav className="hidden md:flex items-center gap-2">
           {navItem("/", "Home")}
+          {navItem("/calculator", "Calculator")}
           {navItem("/blog", "Blog")}
           {navItem("/about", "About")}
           {navItem("/contact", "Contact")}
@@ -54,13 +58,22 @@ ${
         <div className="flex items-center gap-2">
           <Link
             href="/blog"
-            className="md:hidden px-4 py-2 rounded-full font-semibold text-gray-800 hover:bg-orange-100 transition"
+            className={`md:hidden px-4 py-2 rounded-full font-semibold transition ${
+              pathname === "/blog" || pathname.startsWith("/blog/")
+                ? "bg-orange-500 text-white shadow-sm"
+                : "text-gray-800 hover:bg-orange-100"
+            }`}
           >
             Blog
           </Link>
           <Link
             href="/calculator"
-            className="px-5 py-2.5 rounded-full bg-orange-500 text-white font-semibold shadow-sm hover:bg-orange-600 hover:shadow transition"
+            aria-current={pathname === "/calculator" ? "page" : undefined}
+            className={`px-5 py-2.5 rounded-full bg-orange-500 text-white font-semibold shadow-sm hover:bg-orange-600 hover:shadow transition ${
+              pathname === "/calculator"
+                ? "ring-2 ring-orange-300 ring-offset-2"
+                : ""
+            }`}
           >
             Use Calculator
           </Link>

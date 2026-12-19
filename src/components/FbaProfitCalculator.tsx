@@ -865,8 +865,8 @@ export default function FbaProfitCalculator() {
         </div>
       </div>
 
-      <div className="grid gap-6 rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm md:grid-cols-2">
-        <div className="rounded-3xl border border-neutral-200 p-6">
+      <div className="grid items-start gap-6 rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm md:grid-cols-2">
+        <div className="rounded-3xl border border-neutral-200 p-6 md:sticky md:top-24">
           <h2 className="mb-6 text-xl font-bold text-neutral-900">Inputs</h2>
 
           <label className="mb-2 block text-sm font-medium text-neutral-700">
