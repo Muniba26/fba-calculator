@@ -80,14 +80,6 @@ export default function HomePage() {
 />
 
               {/* Lightweight animated profit dashboard (pure CSS, no video) */}
-              <div aria-hidden="true" className="hero-currency-pill">
-                <span className="hero-currency-thumb" />
-                <span>AED</span>
-                <span>SAR</span>
-              </div>
-              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-a">Referral fee</div>
-              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-b">FBA fee</div>
-              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-c">Smart Starting Price</div>
 
               <div className="hero-dashboard" aria-label="Example calculation: net profit 8.24 AED, margin 25.75 percent, ROI 68.67 percent">
                 <div className="flex items-center justify-between gap-3">
