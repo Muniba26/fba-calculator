@@ -48,7 +48,6 @@ ${
         {/* Navigation */}
         <nav className="hidden md:flex items-center gap-2">
           {navItem("/", "Home")}
-          {navItem("/calculator", "Calculator")}
           {navItem("/blog", "Blog")}
           {navItem("/about", "About")}
           {navItem("/contact", "Contact")}
