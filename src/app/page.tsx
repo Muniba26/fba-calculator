@@ -159,6 +159,13 @@ export default function HomePage() {
         </p>
       </section>
 
+      <section aria-labelledby="product-hunting-home" className="mt-12 sm:mt-16 rounded-3xl border border-orange-100 bg-white p-6 sm:p-8 shadow-sm">
+        <p className="text-xs font-bold uppercase tracking-widest text-orange-700">New free tool</p>
+        <h2 id="product-hunting-home" className="mt-2 text-2xl md:text-3xl font-bold text-gray-900">Product Hunting for Amazon UAE &amp; KSA</h2>
+        <p className="mt-3 max-w-3xl text-gray-600 leading-relaxed">Not sure what to sell? Get ranked product ideas for the Gulf market that fit your budget, then analyze any product with honest scoring — Buy, Test Small or Avoid — before you buy stock. No fake sales data.</p>
+        <Link href="/product-hunting" className="mt-5 inline-flex min-h-12 items-center justify-center rounded-full bg-orange-500 px-7 py-3 font-semibold text-white shadow-md shadow-orange-500/25 hover:bg-orange-600 transition">Find my product idea</Link>
+      </section>
+
       <HomeFaqSection />
       {/* HOMEPAGE SEO AUTHORITY SECTION */}
 <section className="mt-12 sm:mt-16 rounded-3xl bg-white p-5 sm:p-6 md:p-10 shadow-sm border border-gray-100 space-y-8">

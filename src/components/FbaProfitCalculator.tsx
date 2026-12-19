@@ -2,16 +2,16 @@
 
 import { useMemo, useState } from "react";
 
-type Market = "AED" | "SAR";
+export type Market = "AED" | "SAR";
 
-type Tier =
+export type Tier =
   | "Small envelope"
   | "Standard envelope"
   | "Large envelope"
   | "Standard parcel"
   | "Oversize";
 
-type Category =
+export type Category =
   | "Apparel"
   | "Automotive"
   | "Baby"
@@ -55,7 +55,7 @@ type Category =
   | "Wireless"
   | "All Other Categories";
 
-const ALL_CATEGORIES: Category[] = [
+export const ALL_CATEGORIES: Category[] = [
   "Apparel",
   "Automotive",
   "Baby",
@@ -100,7 +100,7 @@ const ALL_CATEGORIES: Category[] = [
   "All Other Categories",
 ];
 
-const TIER_OPTIONS: Tier[] = [
+export const TIER_OPTIONS: Tier[] = [
   "Small envelope",
   "Standard envelope",
   "Large envelope",
@@ -108,7 +108,7 @@ const TIER_OPTIONS: Tier[] = [
   "Oversize",
 ];
 
-const WEIGHT_OPTIONS: Record<Tier, string[]> = {
+export const WEIGHT_OPTIONS: Record<Tier, string[]> = {
   "Small envelope": ["≤ 0.1 kg"],
   "Standard envelope": ["≤ 0.1 kg", "≤ 0.2 kg", "≤ 0.5 kg"],
   "Large envelope": ["≤ 1 kg"],
@@ -387,7 +387,7 @@ const UAE_FBA_HIGH: Record<Tier, Record<string, number>> = {
   },
 };
 
-function getSaudiReferral(category: Category, price: number) {
+export function getSaudiReferral(category: Category, price: number) {
   let fee = 0;
   let label = "";
 
@@ -529,7 +529,7 @@ function getSaudiReferral(category: Category, price: number) {
 // Appliances 14%, Toys 15%, Watches 16% up to AED 5,000 then 3%).
 // Perfumes use the FBA rate (13%), as this is an FBA calculator.
 // Minimum referral fee is AED 1 except Grocery and Pet Products (no minimum).
-function getUaeReferral(category: Category, price: number) {
+export function getUaeReferral(category: Category, price: number) {
   let fee = 0;
   let label = "";
   let minimum = 1;
@@ -667,7 +667,7 @@ function getUaeReferral(category: Category, price: number) {
   };
 }
 
-function getFulfillmentFee(
+export function getFulfillmentFee(
   market: Market,
   sellingPrice: number,
   tier: Tier,
@@ -706,7 +706,7 @@ function profitAtPrice(
 // Lowest price (to the nearest 5 fils/halalas) that reaches a target margin.
 // Scans upward because Amazon fee % and FBA bands jump at price thresholds,
 // so profit does not rise smoothly with price.
-function findPriceForMargin(
+export function findPriceForMargin(
   market: Market,
   category: Category,
   tier: Tier,
@@ -725,7 +725,7 @@ function findPriceForMargin(
   return null;
 }
 
-function formatMoney(value: number, market: Market) {
+export function formatMoney(value: number, market: Market) {
   const symbol = market === "AED" ? "AED" : "SAR";
   return `${symbol} ${value.toFixed(2)}`;
 }
