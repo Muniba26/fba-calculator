@@ -4882,7 +4882,7 @@ howToSteps: [
     "/articles/alexa-for-shopping-amazon-uae-ksa-sellers/alexa-for-shopping-uae-ksa-hero.webp",
 
   ogImage:
-    "/articles/alexa-for-shopping-amazon-uae-ksa-sellers/alexa-for-shopping-uae-ksa-og.webp",
+    "/articles/alexa-for-shopping-amazon-uae-ksa-sellers/alexa-for-shopping-uae-ksa-hero.webp",
 
   contentHtml: `
 <p>
