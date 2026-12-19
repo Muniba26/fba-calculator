@@ -37,7 +37,7 @@ const SORTED_GUIDES = [...GUIDES].sort(
 
 export default function BlogPage() {
   return (
-    <main className="mx-auto max-w-7xl px-4 py-14">
+    <main className="mx-auto max-w-7xl px-4 py-10 sm:py-14">
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-neutral-500">
         <Link href="/" className="hover:text-orange-700">Home</Link>
         <span aria-hidden="true"> / </span>
@@ -45,7 +45,7 @@ export default function BlogPage() {
       </nav>
       <div className="text-center">
         <p className="text-xs font-bold uppercase tracking-widest text-orange-700">Seller guides · UAE &amp; KSA</p>
-        <h1 className="mt-2 text-4xl font-bold tracking-tight text-neutral-900 md:text-5xl">
+        <h1 className="mt-2 text-[2rem] font-bold tracking-tight text-neutral-900 sm:text-4xl md:text-5xl">
           Amazon FBA UAE Blog
         </h1>
         <p className="mx-auto mt-4 max-w-3xl text-base text-neutral-600 md:text-lg">
@@ -60,7 +60,7 @@ export default function BlogPage() {
         </ul>
       </div>
 
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+      <div className="mt-10 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 xl:grid-cols-3">
         {SORTED_GUIDES.map((guide, index) => (
           // Serial: latest article gets the highest number, oldest is #1.
           // (computed below as SORTED_GUIDES.length - index)
@@ -76,9 +76,10 @@ export default function BlogPage() {
                 alt=""
                 width={800}
                 height={450}
-                sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 400px"
+                sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) 50vw, 400px"
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchPriority={index === 0 ? "high" : "auto"}
                 className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
-                unoptimized
               />
               <span
                 aria-label={`Article number ${SORTED_GUIDES.length - index} of ${SORTED_GUIDES.length}`}
@@ -87,8 +88,8 @@ export default function BlogPage() {
                 #{SORTED_GUIDES.length - index}
               </span>
             </div>
-            <div className="flex flex-1 flex-col p-6">
-              <div className="mb-4 flex items-center justify-between gap-2">
+            <div className="flex flex-1 flex-col p-5 sm:p-6">
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
                 <span className="inline-flex rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-800">
                   Amazon UAE &amp; KSA
                 </span>
@@ -116,7 +117,7 @@ export default function BlogPage() {
           Free Amazon UAE &amp; KSA calculator with referral and FBA fees checked
           December 2026. Net profit, margin, ROI and Smart Starting Price in seconds.
         </p>
-        <Link href="/calculator" className="mt-5 inline-block rounded-full bg-orange-500 px-7 py-3.5 font-semibold text-white shadow-md shadow-orange-500/25 transition hover:bg-orange-600">
+        <Link href="/calculator" className="mt-5 inline-flex min-h-12 items-center justify-center rounded-full bg-orange-500 px-7 py-3.5 font-semibold text-white shadow-md shadow-orange-500/25 transition hover:bg-orange-600">
           Use the free calculator
         </Link>
       </section>

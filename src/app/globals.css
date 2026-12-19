@@ -285,3 +285,29 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   outline: 3px solid rgba(255, 140, 0, 0.55);
   outline-offset: 1px;
 }
+
+/* ================================
+   Mobile professional + speed polish
+================================ */
+html, body { overflow-x: clip; }
+body { -webkit-tap-highlight-color: transparent; text-rendering: optimizeLegibility; }
+img, video, svg { max-width: 100%; }
+.prose { overflow-wrap: break-word; }
+.prose img { height: auto; border-radius: 16px; }
+.prose pre { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose a { overflow-wrap: anywhere; }
+/* Prevent iOS Safari auto-zoom on focus and keep tap targets comfortable */
+@media (max-width: 767px) {
+  input, select, textarea { font-size: 16px !important; }
+  /* Cheaper hero animation on phones: keep the look, cut blur/paint cost */
+  .hero-animated { animation-duration: 24s; }
+  .hero-orb { filter: none; animation-duration: 14s; }
+  .hero-orb:nth-of-type(3) { display: none; }
+  .hero-image-float { animation-duration: 9s; }
+  .deals-ticker-track { animation-duration: 48s; }
+  button:hover, a:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

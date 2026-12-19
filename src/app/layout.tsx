@@ -72,11 +72,11 @@ export default function RootLayout({
     <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
     <link rel="preconnect" href="https://googleads.g.doubleclick.net" />
     <Script
-  async
   src="https://www.googletagmanager.com/gtag/js?id=G-RFFB858MTE"
+  strategy="afterInteractive"
 />
 
-<Script id="google-analytics">
+<Script id="google-analytics" strategy="afterInteractive">
  {`
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}

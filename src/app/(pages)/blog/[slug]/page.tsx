@@ -113,7 +113,7 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
     );
   }
   return (
-    <main className="mx-auto max-w-6xl px-4 py-10">
+    <main className="mx-auto max-w-6xl px-4 py-8 sm:py-10">
       {faqSchema ? (
   <script
     type="application/ld+json"
@@ -133,10 +133,10 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
       </div>
 
       <header className="mb-8">
-        <h1 className="text-4xl font-bold text-neutral-900">{guide.title}</h1>
+        <h1 className="break-words text-[1.85rem] font-bold leading-tight text-neutral-900 sm:text-4xl">{guide.title}</h1>
 
         {guide.subtitle ? (
-          <p className="mt-3 text-lg text-neutral-600">{guide.subtitle}</p>
+          <p className="mt-3 text-base text-neutral-600 sm:text-lg">{guide.subtitle}</p>
         ) : null}
 
         {guide.authorLine ? (
@@ -150,7 +150,7 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
         ) : null}
       </header>
 
-      <div className="grid gap-10 lg:grid-cols-[280px_minmax(0,1fr)]">
+      <div className="grid min-w-0 gap-8 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-10">
         <aside className="self-start lg:sticky lg:top-24">
           <div className="rounded-2xl border border-neutral-200 bg-white p-5">
   <h2 className="text-xl font-bold text-neutral-900">Table of Contents</h2>
@@ -160,7 +160,7 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
       <a
         key={item.id}
         href={`#${item.id}`}
-        className={`block text-neutral-700 hover:text-black ${
+        className={`flex min-h-11 items-center rounded-lg px-2 py-2 text-neutral-700 hover:bg-orange-50 hover:text-black ${
           item.level === 3 ? "ml-4 text-sm" : "text-base font-medium"
         }`}
       >
@@ -180,14 +180,13 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
   height={700}
   priority
   fetchPriority="high"
-  sizes="(max-width: 768px) 100vw, 900px"
-  className="h-auto w-full"
-  unoptimized
+  sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(100vw - 4rem), 820px"
+  className="h-auto w-full object-cover"
 />
           </div>
 
           <article
-            className="prose prose-neutral max-w-none"
+            className="prose prose-neutral max-w-none break-words"
             dangerouslySetInnerHTML={{
   __html: guide.contentHtml
     .replace(/<h2>(.*?)<\/h2>/g, (_, text) => {

@@ -21,9 +21,9 @@ export const metadata: Metadata = {
 export default function CalculatorPage() {
   return (
     <main className="min-h-screen bg-[#f6f0e6]">
-      <div className="max-w-6xl mx-auto px-6 py-10">
+      <div className="max-w-6xl mx-auto px-4 py-6 sm:px-6 sm:py-10">
         <FbaProfitCalculator />
-        <section className="mt-16 rounded-3xl bg-white p-6 md:p-10 shadow-sm border border-gray-100 space-y-8">
+        <section className="mt-12 sm:mt-16 rounded-3xl bg-white p-5 sm:p-6 md:p-10 shadow-sm border border-gray-100 space-y-8">
 
   <div>
     <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
