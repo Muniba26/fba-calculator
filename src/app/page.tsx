@@ -46,7 +46,7 @@ export default function HomePage() {
                 href="/product-hunting"
                 className="inline-flex min-h-12 w-full items-center justify-center text-center bg-gray-900 text-white font-semibold px-7 py-3.5 rounded-full shadow-md shadow-gray-900/20 hover:bg-orange-600 transition sm:w-auto"
               >
-                Find Winning Product
+                Find Winning Products
               </Link>
             </div>
             <Link

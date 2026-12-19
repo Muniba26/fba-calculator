@@ -58,13 +58,13 @@ ${
           <Link
             href="/product-hunting"
             aria-current={pathname === "/product-hunting" ? "page" : undefined}
-            className={`hidden md:inline-flex min-h-11 items-center whitespace-nowrap px-4 py-2 rounded-full font-semibold transition ${
+            className={`hidden lg:inline-flex min-h-11 items-center whitespace-nowrap px-4 py-2 rounded-full font-bold transition border-2 ${
               pathname === "/product-hunting"
-                ? "bg-orange-500 text-white shadow-sm"
-                : "text-gray-800 hover:bg-orange-100"
+                ? "bg-orange-500 border-orange-500 text-white shadow-md shadow-orange-500/25 ring-2 ring-orange-300 ring-offset-2"
+                : "bg-orange-100 border-orange-500 text-orange-800 shadow-sm hover:bg-orange-500 hover:text-white"
             }`}
           >
-            Product Hunting
+            Find Winning Products
           </Link>
           <Link
             href="/blog"

@@ -55,12 +55,6 @@ export default function ProductHuntingPage() {
             Find product ideas that fit your budget and the Gulf market — heat, Ramadan &amp; Eid,
             back-to-school, travel and expat living — then analyze any product before you buy stock.
           </p>
-          <p className="mt-4 rounded-2xl border border-orange-200 bg-white px-4 py-3 text-sm leading-6 text-gray-700">
-            <strong className="text-gray-900">Honest promise:</strong> estimates here are guidance, not official
-            Amazon sales data. Amazon does not publish exact sales for other sellers, so any tool claiming
-            exact numbers is guessing. We show our scoring reasons openly and use checked UAE/KSA fee tables
-            for profit maths.
-          </p>
           <ul className="mt-5 flex flex-wrap gap-2 text-sm font-medium text-gray-700">
             {["Free · No signup", "28 Gulf product ideas", "Buy / Test Small / Avoid", "Fees checked Dec 2026"].map((chip) => (
               <li key={chip} className="rounded-full border border-orange-100 bg-white px-3 py-1.5 shadow-sm">{chip}</li>
