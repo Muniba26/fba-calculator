@@ -65,7 +65,7 @@ export default function HomePage() {
 
           {/* IMAGE */}
           <div className="flex justify-center lg:justify-start">
-            <div className="relative w-full max-w-[340px] md:max-w-[380px] lg:max-w-[420px] lg:-ml-10">
+            <div className="hero-visual relative w-full max-w-[340px] pb-20 sm:pb-24 md:max-w-[380px] lg:max-w-[420px] lg:-ml-10">
               <div className="absolute -inset-8 rounded-full bg-orange-300/30 blur-3xl"></div>
 
               <Image
@@ -78,6 +78,31 @@ export default function HomePage() {
   sizes="(max-width: 640px) 320px, (max-width: 1024px) 380px, 420px"
   className="hero-image-float relative w-full h-auto object-contain drop-shadow-2xl"
 />
+
+              {/* Lightweight animated profit dashboard (pure CSS, no video) */}
+              <div aria-hidden="true" className="hero-currency-pill">
+                <span className="hero-currency-thumb" />
+                <span>AED</span>
+                <span>SAR</span>
+              </div>
+              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-a">Referral fee</div>
+              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-b">FBA fee</div>
+              <div aria-hidden="true" className="hero-fee-chip hero-fee-chip-c">Smart Starting Price</div>
+
+              <div className="hero-dashboard" aria-label="Example calculation: net profit 8.24 AED, margin 25.75 percent, ROI 68.67 percent">
+                <div className="flex items-center justify-between gap-3">
+                  <p className="text-[11px] font-bold uppercase tracking-widest text-orange-700">Example profit</p>
+                  <span className="hero-live-dot" aria-hidden="true" />
+                </div>
+                <p className="mt-1 text-2xl font-extrabold leading-none text-gray-900 sm:text-3xl">
+                  AED <span className="hero-profit-number">8.24</span>
+                </p>
+                <div className="hero-profit-bar" aria-hidden="true"><span /></div>
+                <div className="mt-2 flex items-center justify-between text-xs font-semibold text-gray-600 sm:text-sm">
+                  <span>Margin <strong className="text-gray-900">25.75%</strong></span>
+                  <span>ROI <strong className="text-gray-900">68.67%</strong></span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
