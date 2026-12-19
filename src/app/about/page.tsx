@@ -16,7 +16,7 @@ export default function AboutPage() {
 
         <Link
           href="/"
-          className="px-4 py-2 rounded-lg bg-black text-white hover:opacity-90 transition"
+          className="px-4 py-2 rounded-full bg-orange-500 font-semibold text-white shadow-sm hover:bg-orange-600 transition"
         >
           Back to Home
         </Link>
@@ -39,6 +39,24 @@ export default function AboutPage() {
     sellers who want clearer visibility on Amazon marketplace costs.
   </p>
 </div>
+
+      <section className="mt-6 grid gap-5 md:grid-cols-3">
+        {[
+          ["How fees are checked", "Referral and FBA fee tables are checked against Amazon.ae and Amazon.sa official pricing pages. Last full check: 10 December 2026, including the UAE FBA column above AED 50."],
+          ["Independent tool", "FBA Calculator UAE is independent and not affiliated with Amazon. Estimates exclude VAT, storage and returns — confirm final fees in Seller Central."],
+          ["Made for this region", "Built specifically for UAE (AED) and Saudi Arabia (SAR) sellers, with Smart Starting Price for market-entry, healthy-profit and premium pricing."],
+        ].map(([title, text]) => (
+          <article key={title} className="rounded-2xl border border-orange-100 bg-white p-5 shadow-sm">
+            <h2 className="font-bold text-gray-900">{title}</h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">{text}</p>
+          </article>
+        ))}
+      </section>
+      <p className="mt-6 text-center">
+        <Link href="/calculator" className="inline-block rounded-full bg-orange-500 px-7 py-3.5 font-semibold text-white shadow-md shadow-orange-500/25 transition hover:bg-orange-600">
+          Use the free calculator
+        </Link>
+      </p>
 
     </main>
   );
