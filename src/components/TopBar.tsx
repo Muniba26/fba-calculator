@@ -56,6 +56,17 @@ ${
         {/* CTA */}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <Link
+            href="/product-hunting"
+            aria-current={pathname === "/product-hunting" ? "page" : undefined}
+            className={`hidden lg:inline-flex min-h-11 items-center whitespace-nowrap px-4 py-2 rounded-full font-bold transition border-2 ${
+              pathname === "/product-hunting"
+                ? "bg-orange-500 border-orange-500 text-white shadow-md shadow-orange-500/25 ring-2 ring-orange-300 ring-offset-2"
+                : "bg-orange-100 border-orange-500 text-orange-800 shadow-sm hover:bg-orange-500 hover:text-white"
+            }`}
+          >
+            Find Winning Products
+          </Link>
+          <Link
             href="/blog"
             className={`md:hidden inline-flex min-h-11 items-center px-3.5 py-2 rounded-full font-semibold transition ${
               pathname === "/blog" || pathname.startsWith("/blog/")

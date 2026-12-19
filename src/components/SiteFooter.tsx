@@ -14,6 +14,7 @@ export default function SiteFooter() {
         </p>
 
         <nav aria-label="Footer" className="flex flex-wrap items-center gap-1 text-sm text-gray-800 font-semibold">
+          <Link href="/product-hunting" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">Product Hunting</Link>
           <Link href="/about" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">About</Link>
           <Link href="/contact" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">Contact</Link>
           <Link href="/privacy" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">Privacy</Link>

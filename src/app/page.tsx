@@ -43,12 +43,18 @@ export default function HomePage() {
               </Link>
 
               <Link
-                href="/blog"
-                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-white text-gray-900 font-semibold px-7 py-3.5 rounded-full border border-gray-200 shadow-sm hover:border-orange-300 hover:text-orange-700 transition sm:w-auto"
+                href="/product-hunting"
+                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-orange-100 text-orange-800 font-bold px-7 py-3.5 rounded-full border-2 border-orange-400 shadow-md shadow-orange-500/15 hover:bg-orange-200 hover:border-orange-500 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-orange-500/20 transition sm:w-auto"
               >
-                Read the Blog: Amazon UAE &amp; KSA Selling
+                Find Winning Products
               </Link>
             </div>
+            <Link
+              href="/blog"
+              className="mt-4 inline-flex min-h-11 items-center font-semibold text-orange-700 underline decoration-orange-300 underline-offset-4 hover:text-orange-800"
+            >
+              Read the Blog: Amazon UAE &amp; KSA Selling
+            </Link>
 
             <ul className="mt-6 flex flex-wrap gap-2 text-sm font-medium text-gray-700">
               {["Free · No signup", "AED + SAR", "Profit · Margin · ROI", "Fees checked Dec 2026"].map((chip) => (
@@ -157,6 +163,13 @@ export default function HomePage() {
           Independent tool — not affiliated with Amazon. Fees exclude VAT, storage
           and returns; always confirm final fees in Seller Central.
         </p>
+      </section>
+
+      <section aria-labelledby="product-hunting-home" className="mt-12 sm:mt-16 rounded-3xl border border-orange-100 bg-white p-6 sm:p-8 shadow-sm">
+        <p className="text-xs font-bold uppercase tracking-widest text-orange-700">New free tool</p>
+        <h2 id="product-hunting-home" className="mt-2 text-2xl md:text-3xl font-bold text-gray-900">Product Hunting for Amazon UAE &amp; KSA</h2>
+        <p className="mt-3 max-w-3xl text-gray-600 leading-relaxed">Not sure what to sell? Get ranked product ideas for the Gulf market that fit your budget, then analyze any product with honest scoring — Buy, Test Small or Avoid — before you buy stock. No fake sales data.</p>
+        <Link href="/product-hunting" className="mt-5 inline-flex min-h-12 items-center justify-center rounded-full bg-orange-500 px-7 py-3 font-semibold text-white shadow-md shadow-orange-500/25 hover:bg-orange-600 transition">Find my product idea</Link>
       </section>
 
       <HomeFaqSection />
