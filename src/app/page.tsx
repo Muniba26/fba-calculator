@@ -79,7 +79,6 @@ export default function HomePage() {
   className="hero-image-float relative w-full h-auto object-contain drop-shadow-2xl"
 />
             </div>
-            </div>
           </div>
         </div>
 
