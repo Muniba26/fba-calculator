@@ -20,6 +20,21 @@ export const metadata: Metadata = {
   },
 };
 
+// Latest article first: sort by updatedAt ("Month YYYY") descending.
+// Equal dates keep their existing order in GUIDES (stable sort).
+// Serial numbers run from the total count at the top down to #1 at the
+// bottom, so a future article automatically appears on top with the
+// new highest serial number.
+function guideDateValue(updatedAt?: string): number {
+  if (!updatedAt) return 0;
+  const parsed = Date.parse(`1 ${updatedAt}`);
+  return Number.isNaN(parsed) ? 0 : parsed;
+}
+
+const SORTED_GUIDES = [...GUIDES].sort(
+  (a, b) => guideDateValue(b.updatedAt) - guideDateValue(a.updatedAt),
+);
+
 export default function BlogPage() {
   return (
     <main className="mx-auto max-w-7xl px-4 py-14">
@@ -46,7 +61,9 @@ export default function BlogPage() {
       </div>
 
       <div className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
-        {GUIDES.map((guide) => (
+        {SORTED_GUIDES.map((guide, index) => (
+          // Serial: latest article gets the highest number, oldest is #1.
+          // (computed below as SORTED_GUIDES.length - index)
           <Link
             key={guide.slug}
             href={`/blog/${guide.slug}`}
@@ -63,6 +80,12 @@ export default function BlogPage() {
                 className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
                 unoptimized
               />
+              <span
+                aria-label={`Article number ${SORTED_GUIDES.length - index} of ${SORTED_GUIDES.length}`}
+                className="absolute left-3 top-3 rounded-full bg-orange-500 px-2.5 py-1 text-xs font-bold text-white shadow-md shadow-orange-500/30"
+              >
+                #{SORTED_GUIDES.length - index}
+              </span>
             </div>
             <div className="flex flex-1 flex-col p-6">
               <div className="mb-4 flex items-center justify-between gap-2">
