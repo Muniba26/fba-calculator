@@ -65,7 +65,7 @@ export default function HomePage() {
 
           {/* IMAGE */}
           <div className="flex justify-center lg:justify-start">
-            <div className="relative w-full max-w-[340px] md:max-w-[380px] lg:max-w-[420px] lg:-ml-10">
+            <div className="hero-visual relative w-full max-w-[340px] md:max-w-[380px] lg:max-w-[420px] lg:-ml-10">
               <div className="absolute -inset-8 rounded-full bg-orange-300/30 blur-3xl"></div>
 
               <Image
