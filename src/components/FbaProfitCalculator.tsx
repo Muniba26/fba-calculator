@@ -868,10 +868,10 @@ export default function FbaProfitCalculator() {
   }
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-10">
-      <div className="mb-8 flex items-start justify-between gap-4">
+    <section className="mx-auto max-w-6xl px-0 py-6 sm:px-4 sm:py-10">
+      <div className="mb-6 flex flex-col gap-4 sm:mb-8 md:flex-row md:items-start md:justify-between">
         <div>
-          <h1 className="text-4xl font-bold text-neutral-900">
+          <h1 className="text-3xl font-bold text-neutral-900 sm:text-4xl">
             FBA Profit Calculator
           </h1>
           <p className="mt-2 text-neutral-600">
@@ -886,11 +886,11 @@ export default function FbaProfitCalculator() {
           </ul>
         </div>
 
-        <div className="flex items-center gap-2 rounded-full bg-transparent" role="group" aria-label="Choose marketplace currency">
+        <div className="grid w-full max-w-xs grid-cols-2 items-center gap-2 rounded-full bg-transparent md:w-auto" role="group" aria-label="Choose marketplace currency">
           <button
             onClick={() => setMarket("AED")}
             aria-pressed={market === "AED"}
-            className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
+            className={`min-h-11 rounded-full px-5 py-2.5 text-sm font-semibold transition ${
               market === "AED"
                 ? "bg-black text-white"
                 : "bg-white text-neutral-700 border border-neutral-300"
@@ -902,7 +902,7 @@ export default function FbaProfitCalculator() {
           <button
             onClick={() => setMarket("SAR")}
             aria-pressed={market === "SAR"}
-            className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
+            className={`min-h-11 rounded-full px-5 py-2.5 text-sm font-semibold transition ${
               market === "SAR"
                 ? "bg-black text-white"
                 : "bg-white text-neutral-700 border border-neutral-300"
@@ -913,8 +913,8 @@ export default function FbaProfitCalculator() {
         </div>
       </div>
 
-      <div className="grid items-start gap-6 rounded-3xl border border-neutral-200 bg-white p-6 shadow-sm md:grid-cols-2">
-        <div className="rounded-3xl border border-neutral-200 p-6 md:sticky md:top-24">
+      <div className="grid items-start gap-5 rounded-3xl border border-neutral-200 bg-white p-4 shadow-sm sm:p-6 md:grid-cols-2">
+        <div className="min-w-0 rounded-3xl border border-neutral-200 p-4 sm:p-6 md:sticky md:top-24">
           <h2 className="mb-6 text-xl font-bold text-neutral-900">Inputs</h2>
 
           <label htmlFor="category" className="mb-2 block text-sm font-medium text-neutral-700">
@@ -924,7 +924,7 @@ export default function FbaProfitCalculator() {
             id="category"
             value={category}
             onChange={(e) => setCategory(e.target.value as Category)}
-            className="mb-6 w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+            className="mb-6 min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
           >
             {ALL_CATEGORIES.map((item) => (
               <option key={item} value={item}>
@@ -946,7 +946,7 @@ export default function FbaProfitCalculator() {
                 id="selling-price"
                 value={sellingPriceInput}
                 onChange={(e) => setSellingPriceInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
@@ -962,7 +962,7 @@ export default function FbaProfitCalculator() {
                 id="product-cost"
                 value={productCostInput}
                 onChange={(e) => setProductCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
@@ -978,7 +978,7 @@ export default function FbaProfitCalculator() {
                 id="shipping-cost"
                 value={shippingCostInput}
                 onChange={(e) => setShippingCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
@@ -994,7 +994,7 @@ export default function FbaProfitCalculator() {
                 id="ppc-cost"
                 value={ppcCostInput}
                 onChange={(e) => setPpcCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
           </div>
@@ -1014,7 +1014,7 @@ export default function FbaProfitCalculator() {
                 id="size-tier"
                 value={tier}
                 onChange={(e) => setTier(e.target.value as Tier)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               >
                 {TIER_OPTIONS.map((item) => (
                   <option key={item} value={item}>
@@ -1032,7 +1032,7 @@ export default function FbaProfitCalculator() {
                 id="weight-bracket"
                 value={effectiveWeight}
                 onChange={(e) => setWeight(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
+                className="min-h-12 w-full rounded-2xl border border-neutral-300 px-4 py-3 text-base outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               >
                 {WEIGHT_OPTIONS[tier].map((item) => (
                   <option key={item} value={item}>
@@ -1049,19 +1049,19 @@ export default function FbaProfitCalculator() {
           </p>
         </div>
 
-        <div className="rounded-3xl border border-neutral-200 p-6">
+        <div className="min-w-0 rounded-3xl border border-neutral-200 p-4 sm:p-6">
           <div className="mb-6 flex items-center justify-between">
             <h2 className="text-xl font-bold text-neutral-900">Results</h2>
             <span className="text-sm text-neutral-500">Live</span>
           </div>
           <div className="print-hidden mb-4 flex flex-wrap gap-2">
-            <button type="button" onClick={copySummary} className="rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-orange-600">
+            <button type="button" onClick={copySummary} className="min-h-11 rounded-full bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-orange-600">
               {copied ? "Copied ✓" : "Copy summary"}
             </button>
-            <button type="button" onClick={shareSummary} className="rounded-full border border-orange-300 bg-white px-4 py-2 text-sm font-semibold text-orange-800 transition hover:bg-orange-50">
+            <button type="button" onClick={shareSummary} className="min-h-11 rounded-full border border-orange-300 bg-white px-4 py-2.5 text-sm font-semibold text-orange-800 transition hover:bg-orange-50">
               Share summary
             </button>
-            <button type="button" onClick={() => window.print()} className="rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm font-semibold text-neutral-800 transition hover:bg-neutral-50">
+            <button type="button" onClick={() => window.print()} className="min-h-11 rounded-full border border-neutral-300 bg-white px-4 py-2.5 text-sm font-semibold text-neutral-800 transition hover:bg-neutral-50">
               Print breakdown
             </button>
             <span aria-live="polite" className="sr-only">{copied ? "Profit summary copied" : ""}</span>
@@ -1073,7 +1073,7 @@ export default function FbaProfitCalculator() {
           >
             <p className="text-sm text-neutral-500">Net profit (per unit)</p>
             <p
-              className={`mt-2 text-5xl font-bold ${
+              className={`mt-2 break-words text-4xl font-bold sm:text-5xl ${
                 result.netProfit >= 0 ? "text-neutral-900" : "text-red-700"
               }`}
             >
@@ -1099,35 +1099,35 @@ export default function FbaProfitCalculator() {
           </div>
 
           <div className="space-y-3">
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Selling price</span>
               <span className="font-semibold">
                 {formatMoney(sellingPrice, market)}
               </span>
             </div>
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Referral fee (auto)</span>
               <span className="font-semibold">
                 {formatMoney(result.referralFee, market)} ({result.referralLabel})
               </span>
             </div>
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Fulfillment fee (auto)</span>
               <span className="font-semibold">
                 {formatMoney(result.fulfillmentFee, market)} • {tier}, {effectiveWeight}
               </span>
             </div>
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Amazon fees (total)</span>
               <span className="font-semibold">
                 {formatMoney(result.totalAmazonFees, market)}
               </span>
             </div>
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">
                 Net proceeds (before your costs)
               </span>
@@ -1136,7 +1136,7 @@ export default function FbaProfitCalculator() {
               </span>
             </div>
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Product cost</span>
               <span className="font-semibold">
                 {formatMoney(productCost, market)}
@@ -1144,7 +1144,7 @@ export default function FbaProfitCalculator() {
             </div>
 
             {shippingCost > 0 ? (
-              <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
                 <span className="text-neutral-700">Shipping to Amazon</span>
                 <span className="font-semibold">
                   {formatMoney(shippingCost, market)}
@@ -1153,7 +1153,7 @@ export default function FbaProfitCalculator() {
             ) : null}
 
             {ppcCost > 0 ? (
-              <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
                 <span className="text-neutral-700">PPC / ads cost</span>
                 <span className="font-semibold">
                   {formatMoney(ppcCost, market)}
@@ -1161,7 +1161,7 @@ export default function FbaProfitCalculator() {
               </div>
             ) : null}
 
-            <div className="flex items-center justify-between rounded-2xl border border-neutral-200 px-4 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-2xl border border-neutral-200 px-4 py-3.5">
               <span className="text-neutral-700">Total costs (per unit)</span>
               <span className="font-semibold">
                 {formatMoney(result.totalCosts, market)}
@@ -1170,7 +1170,7 @@ export default function FbaProfitCalculator() {
           </div>
 
 
-          <div className="mt-6 rounded-3xl border border-orange-200 bg-orange-50 p-5">
+          <div className="mt-6 rounded-3xl border border-orange-200 bg-orange-50 p-4 sm:p-5">
             <h3 className="text-lg font-bold text-neutral-900">
               Smart Starting Price
             </h3>
@@ -1192,7 +1192,7 @@ export default function FbaProfitCalculator() {
                   className="w-full rounded-2xl border border-orange-200 bg-white px-4 py-4 text-left transition hover:border-orange-400 hover:shadow-sm"
                   title="Tap to use this price in the calculator"
                 >
-                  <div className="flex items-center justify-between gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-3">
                     <span className="font-semibold text-neutral-800">
                       {item.name}
                     </span>
