@@ -16,13 +16,13 @@ export default function ContactPage() {
 
         <Link
           href="/"
-          className="px-4 py-2 rounded-lg bg-black text-white hover:opacity-90 transition"
+          className="px-4 py-2 rounded-full bg-orange-500 font-semibold text-white shadow-sm hover:bg-orange-600 transition"
         >
           Back to Home
         </Link>
       </div>
 
-      <div className="mt-6 text-gray-700 leading-relaxed">
+      <div className="mt-6 rounded-2xl border border-orange-100 bg-white p-6 text-gray-700 shadow-sm leading-relaxed">
   <p>
     For inquiries, partnerships, or feedback regarding FBA Calculator UAE,
     please contact us at the email below.

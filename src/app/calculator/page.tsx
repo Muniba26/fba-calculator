@@ -5,6 +5,17 @@ export const metadata: Metadata = {
   title: "FBA Profit Calculator UAE | Amazon Seller Fees & ROI Tool",
   description:
     "Calculate Amazon UAE selling fees, FBA charges, net profit, profit margin and ROI with our simple FBA profit calculator for Amazon.ae sellers.",
+  alternates: { canonical: "https://www.fbacalculatoruae.com/calculator" },
+  openGraph: {
+    title: "FBA Profit Calculator UAE & KSA | Amazon Seller Fees & ROI Tool",
+    description:
+      "Free Amazon.ae and Amazon.sa profit calculator: referral fees, FBA fees, net profit, margin, ROI and Smart Starting Price.",
+    url: "https://www.fbacalculatoruae.com/calculator",
+    siteName: "FBA Calculator UAE & KSA",
+    images: [{ url: "/og-image-1200x630.png", width: 1200, height: 630, alt: "FBA Profit Calculator UAE & KSA" }],
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function CalculatorPage() {
@@ -190,6 +201,33 @@ export default function CalculatorPage() {
     }),
   }}
 />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              { "@type": "Question", name: "Is this Amazon FBA calculator free?", acceptedAnswer: { "@type": "Answer", text: "Yes. The calculator is completely free for Amazon UAE and Saudi Arabia sellers." } },
+              { "@type": "Question", name: "Does this calculator work for Amazon Saudi Arabia?", acceptedAnswer: { "@type": "Answer", text: "Yes. The calculator supports both UAE (AED) and Saudi Arabia (SAR) marketplaces." } },
+              { "@type": "Question", name: "Can I calculate ROI and profit margin?", acceptedAnswer: { "@type": "Answer", text: "Yes. The calculator helps estimate ROI, net profit and expected profit margins before launching products." } },
+            ],
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.fbacalculatoruae.com" },
+              { "@type": "ListItem", position: 2, name: "Calculator", item: "https://www.fbacalculatoruae.com/calculator" },
+            ],
+          }),
+        }}
+      />
     </main>
   );
 }

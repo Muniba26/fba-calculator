@@ -1,10 +1,18 @@
 import "./globals.css";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import TopBar from "@/components/TopBar";
 import SiteFooter from "@/components/SiteFooter";
 import Script from "next/script";
 
+export const viewport: Viewport = {
+  themeColor: "#f97316",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.fbacalculatoruae.com" },
+  robots: { index: true, follow: true },
   metadataBase: new URL("https://www.fbacalculatoruae.com"),
   title: {
   default: "FBA Calculator UAE & KSA",
@@ -101,12 +109,7 @@ export default function RootLayout({
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "FBA Calculator UAE",
-      url: "https://www.fbacalculatoruae.com",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: "https://www.fbacalculatoruae.com/blog?query={search_term_string}",
-        "query-input": "required name=search_term_string",
-      },
+      url: "https://www.fbacalculatoruae.com"
     }),
   }}
 />
@@ -121,7 +124,13 @@ export default function RootLayout({
       name: "FBA Calculator UAE",
       url: "https://www.fbacalculatoruae.com",
       logo: "https://www.fbacalculatoruae.com/icon-512.png",
-      sameAs: [],
+      email: "contact@fbacalculatoruae.com",
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "contact@fbacalculatoruae.com",
+        contactType: "customer support",
+        availableLanguage: ["en"],
+      },
     }),
   }}
 />

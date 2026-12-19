@@ -119,6 +119,46 @@ export default function HomePage() {
       {/* HOOK SECTION */}
       <HomeProductResearchSection />
 
+      <section aria-labelledby="how-we-check" className="mt-16">
+        <h2 id="how-we-check" className="text-center text-2xl md:text-3xl font-bold text-gray-900">
+          Built for UAE &amp; KSA sellers, checked against Amazon&apos;s own fee pages
+        </h2>
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          {[
+            {
+              title: "Fees checked 10 December 2026",
+              text: "Referral and FBA tables checked against Amazon.ae and Amazon.sa official pricing pages, including the new UAE FBA column above AED 50.",
+              href: "/blog/amazon-uae-fees-december-2026-update",
+              cta: "See what changed",
+            },
+            {
+              title: "Real profit, not just price minus cost",
+              text: "Product cost, shipping to Amazon and PPC are included, so net profit, margin and ROI show what you really keep per unit.",
+              href: "/calculator",
+              cta: "Calculate your profit",
+            },
+            {
+              title: "Smart Starting Price",
+              text: "Market-entry, healthy-profit and premium prices from your own costs — start low to win space, then raise as reviews grow.",
+              href: "/calculator",
+              cta: "Try Smart Starting Price",
+            },
+          ].map((card) => (
+            <article key={card.title} className="rounded-3xl border border-orange-100 bg-white p-6 shadow-sm">
+              <h3 className="text-lg font-bold text-gray-900">{card.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-gray-600">{card.text}</p>
+              <Link href={card.href} className="mt-4 inline-block text-sm font-bold text-orange-700 hover:text-orange-800">
+                {card.cta} <span aria-hidden="true">→</span>
+              </Link>
+            </article>
+          ))}
+        </div>
+        <p className="mt-5 text-center text-sm text-gray-500">
+          Independent tool — not affiliated with Amazon. Fees exclude VAT, storage
+          and returns; always confirm final fees in Seller Central.
+        </p>
+      </section>
+
       <HomeFaqSection />
       {/* HOMEPAGE SEO AUTHORITY SECTION */}
 <section className="mt-16 rounded-3xl bg-white p-6 md:p-10 shadow-sm border border-gray-100 space-y-8">

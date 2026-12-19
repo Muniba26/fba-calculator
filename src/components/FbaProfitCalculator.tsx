@@ -745,6 +745,7 @@ export default function FbaProfitCalculator() {
   const [ppcCostInput, setPpcCostInput] = useState<string>("0");
   const [tier, setTier] = useState<Tier>("Standard parcel");
   const [weight, setWeight] = useState<string>("≤ 0.25 kg");
+  const [copied, setCopied] = useState(false);
 
   const sellingPrice = parseAmount(sellingPriceInput);
   const productCost = parseAmount(productCostInput);
@@ -826,6 +827,46 @@ export default function FbaProfitCalculator() {
     ];
   }, [market, category, tier, effectiveWeight, productCost, shippingCost, ppcCost]);
 
+  const summaryText = [
+    "FBA Calculator UAE & KSA — profit summary",
+    `Marketplace: ${market === "AED" ? "Amazon.ae (UAE)" : "Amazon.sa (Saudi Arabia)"}`,
+    `Category: ${category} · ${tier}, ${effectiveWeight}`,
+    `Selling price: ${formatMoney(sellingPrice, market)}`,
+    `Product cost: ${formatMoney(productCost, market)} · Shipping: ${formatMoney(shippingCost, market)} · PPC: ${formatMoney(ppcCost, market)}`,
+    `Referral fee: ${formatMoney(result.referralFee, market)} (${result.referralLabel}) · FBA fee: ${formatMoney(result.fulfillmentFee, market)}`,
+    `Net profit: ${formatMoney(result.netProfit, market)} per unit · Margin: ${result.margin.toFixed(2)}% · ROI: ${result.roi === null ? "add product cost" : `${result.roi.toFixed(2)}%`}`,
+    ...smartPrices.map((item) =>
+      "price" in item && item.price
+        ? `${item.name}: ${formatMoney(item.price, market)}`
+        : `${item.name}: add product cost`
+    ),
+    "Fees checked 10 December 2026, excluding VAT. Confirm final fees in Seller Central.",
+    "https://www.fbacalculatoruae.com/calculator",
+  ].join("\n");
+
+  async function copySummary() {
+    try {
+      await navigator.clipboard.writeText(summaryText);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2500);
+    } catch {
+      setCopied(false);
+    }
+  }
+
+  async function shareSummary() {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: "FBA profit summary", text: summaryText });
+        return;
+      } catch {
+        /* user cancelled share sheet */
+        return;
+      }
+    }
+    await copySummary();
+  }
+
   return (
     <section className="mx-auto max-w-6xl px-4 py-10">
       <div className="mb-8 flex items-start justify-between gap-4">
@@ -838,11 +879,17 @@ export default function FbaProfitCalculator() {
               ? "UAE calculator: Amazon referral + FBA fulfillment fees, minus your product cost, shipping and PPC. VAT not included."
               : "Saudi calculator: Amazon referral + FBA fulfillment fees, minus your product cost, shipping and PPC. VAT not included."}
           </p>
+          <ul className="mt-4 flex flex-wrap gap-2 text-xs font-semibold text-neutral-700">
+            {["Free · No signup", "Fees checked 10 Dec 2026", "UAE AED + Saudi SAR", "Independent — not affiliated with Amazon"].map((badge) => (
+              <li key={badge} className="rounded-full border border-orange-200 bg-white px-3 py-1.5 shadow-sm">{badge}</li>
+            ))}
+          </ul>
         </div>
 
-        <div className="flex items-center gap-2 rounded-full bg-transparent">
+        <div className="flex items-center gap-2 rounded-full bg-transparent" role="group" aria-label="Choose marketplace currency">
           <button
             onClick={() => setMarket("AED")}
+            aria-pressed={market === "AED"}
             className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
               market === "AED"
                 ? "bg-black text-white"
@@ -854,6 +901,7 @@ export default function FbaProfitCalculator() {
 
           <button
             onClick={() => setMarket("SAR")}
+            aria-pressed={market === "SAR"}
             className={`rounded-full px-5 py-2 text-sm font-semibold transition ${
               market === "SAR"
                 ? "bg-black text-white"
@@ -869,13 +917,14 @@ export default function FbaProfitCalculator() {
         <div className="rounded-3xl border border-neutral-200 p-6 md:sticky md:top-24">
           <h2 className="mb-6 text-xl font-bold text-neutral-900">Inputs</h2>
 
-          <label className="mb-2 block text-sm font-medium text-neutral-700">
+          <label htmlFor="category" className="mb-2 block text-sm font-medium text-neutral-700">
             Choose Category
           </label>
           <select
+            id="category"
             value={category}
             onChange={(e) => setCategory(e.target.value as Category)}
-            className="mb-6 w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+            className="mb-6 w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
           >
             {ALL_CATEGORIES.map((item) => (
               <option key={item} value={item}>
@@ -886,7 +935,7 @@ export default function FbaProfitCalculator() {
 
           <div className="mb-6 grid gap-4 md:grid-cols-2">
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="selling-price" className="mb-2 block text-sm font-medium text-neutral-700">
                 Selling price ({market})
               </label>
               <input
@@ -894,14 +943,15 @@ export default function FbaProfitCalculator() {
                 min={0}
                 step="0.01"
                 inputMode="decimal"
+                id="selling-price"
                 value={sellingPriceInput}
                 onChange={(e) => setSellingPriceInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="product-cost" className="mb-2 block text-sm font-medium text-neutral-700">
                 Product cost per unit ({market})
               </label>
               <input
@@ -909,14 +959,15 @@ export default function FbaProfitCalculator() {
                 min={0}
                 step="0.01"
                 inputMode="decimal"
+                id="product-cost"
                 value={productCostInput}
                 onChange={(e) => setProductCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="shipping-cost" className="mb-2 block text-sm font-medium text-neutral-700">
                 Shipping to Amazon per unit ({market}, optional)
               </label>
               <input
@@ -924,14 +975,15 @@ export default function FbaProfitCalculator() {
                 min={0}
                 step="0.01"
                 inputMode="decimal"
+                id="shipping-cost"
                 value={shippingCostInput}
                 onChange={(e) => setShippingCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="ppc-cost" className="mb-2 block text-sm font-medium text-neutral-700">
                 PPC / ads cost per unit ({market}, optional)
               </label>
               <input
@@ -939,9 +991,10 @@ export default function FbaProfitCalculator() {
                 min={0}
                 step="0.01"
                 inputMode="decimal"
+                id="ppc-cost"
                 value={ppcCostInput}
                 onChange={(e) => setPpcCostInput(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               />
             </div>
           </div>
@@ -954,13 +1007,14 @@ export default function FbaProfitCalculator() {
 
           <div className="grid gap-4 md:grid-cols-2">
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="size-tier" className="mb-2 block text-sm font-medium text-neutral-700">
                 Size tier
               </label>
               <select
+                id="size-tier"
                 value={tier}
                 onChange={(e) => setTier(e.target.value as Tier)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               >
                 {TIER_OPTIONS.map((item) => (
                   <option key={item} value={item}>
@@ -971,13 +1025,14 @@ export default function FbaProfitCalculator() {
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-neutral-700">
+              <label htmlFor="weight-bracket" className="mb-2 block text-sm font-medium text-neutral-700">
                 Weight bracket
               </label>
               <select
+                id="weight-bracket"
                 value={effectiveWeight}
                 onChange={(e) => setWeight(e.target.value)}
-                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none"
+                className="w-full rounded-2xl border border-neutral-300 px-4 py-3 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200"
               >
                 {WEIGHT_OPTIONS[tier].map((item) => (
                   <option key={item} value={item}>
@@ -998,6 +1053,18 @@ export default function FbaProfitCalculator() {
           <div className="mb-6 flex items-center justify-between">
             <h2 className="text-xl font-bold text-neutral-900">Results</h2>
             <span className="text-sm text-neutral-500">Live</span>
+          </div>
+          <div className="print-hidden mb-4 flex flex-wrap gap-2">
+            <button type="button" onClick={copySummary} className="rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-orange-600">
+              {copied ? "Copied ✓" : "Copy summary"}
+            </button>
+            <button type="button" onClick={shareSummary} className="rounded-full border border-orange-300 bg-white px-4 py-2 text-sm font-semibold text-orange-800 transition hover:bg-orange-50">
+              Share summary
+            </button>
+            <button type="button" onClick={() => window.print()} className="rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm font-semibold text-neutral-800 transition hover:bg-neutral-50">
+              Print breakdown
+            </button>
+            <span aria-live="polite" className="sr-only">{copied ? "Profit summary copied" : ""}</span>
           </div>
 
           <div

@@ -274,3 +274,14 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .deals-ticker-track { animation: none; }
 }
+
+/* Professional polish: print-friendly calculator breakdown */
+@media print {
+  header, footer, .print-hidden, .deals-ticker { display: none !important; }
+  body { background: #ffffff !important; }
+  section { padding: 0 !important; }
+}
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(255, 140, 0, 0.55);
+  outline-offset: 1px;
+}

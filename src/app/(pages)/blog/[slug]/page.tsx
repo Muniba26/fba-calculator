@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { GUIDES, getGuideBySlug } from "@/lib/guides";
+import Link from "next/link";
 import BackToGuides from "@/components/BackToGuides";
 import RelatedGuides from "@/components/RelatedGuides";
 import ProductResearchLinks from "@/components/ProductResearchLinks";
@@ -120,6 +121,13 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
   />
 ) : null}
 
+      <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-1 text-sm text-neutral-500">
+        <Link href="/" className="hover:text-orange-700">Home</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/blog" className="hover:text-orange-700">Blog</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" className="font-semibold text-neutral-800">{guide.title}</span>
+      </nav>
       <div className="mb-6">
         <BackToGuides />
       </div>
@@ -217,6 +225,7 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
       "@context": "https://schema.org",
       "@type": "Article",
       headline: guide.title,
+      image: guide.ogImage || guide.heroImage,
       description: guide.seoDescription || guide.excerpt,
       author: {
         "@type": "Organization",
@@ -236,6 +245,20 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
       },
       url: `https://www.fbacalculatoruae.com/blog/${guide.slug}`,
       inLanguage: "en",
+    }),
+  }}
+/>
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.fbacalculatoruae.com" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.fbacalculatoruae.com/blog" },
+        { "@type": "ListItem", position: 3, name: guide.title, item: `https://www.fbacalculatoruae.com/blog/${guide.slug}` },
+      ],
     }),
   }}
 />
