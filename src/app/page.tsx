@@ -44,7 +44,7 @@ export default function HomePage() {
 
               <Link
                 href="/product-hunting"
-                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-gray-900 text-white font-semibold px-7 py-3.5 rounded-full shadow-md shadow-gray-900/20 hover:bg-orange-600 transition sm:w-auto"
+                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-orange-100 text-orange-800 font-bold px-7 py-3.5 rounded-full border-2 border-orange-400 shadow-md shadow-orange-500/15 hover:bg-orange-200 hover:border-orange-500 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-orange-500/20 transition sm:w-auto"
               >
                 Find Winning Products
               </Link>

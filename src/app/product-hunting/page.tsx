@@ -56,7 +56,7 @@ export default function ProductHuntingPage() {
             back-to-school, travel and expat living — then analyze any product before you buy stock.
           </p>
           <ul className="mt-5 flex flex-wrap gap-2 text-sm font-medium text-gray-700">
-            {["Free · No signup", "28 Gulf product ideas", "Buy / Test Small / Avoid", "Fees checked Dec 2026"].map((chip) => (
+            {["Free · No signup", "UAE & KSA market ideas", "Smart opportunity score", "Profit checked before stock"].map((chip) => (
               <li key={chip} className="rounded-full border border-orange-100 bg-white px-3 py-1.5 shadow-sm">{chip}</li>
             ))}
           </ul>
