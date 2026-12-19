@@ -83,7 +83,7 @@ export default function HomePage() {
   fetchPriority="high"
   quality={70}
   sizes="(max-width: 640px) 320px, (max-width: 1024px) 380px, 420px"
-  className="hero-image-float relative aspect-square w-full h-auto rounded-[2rem] bg-orange-100/60 object-contain drop-shadow-2xl"
+  className="hero-image-float relative w-full h-auto bg-transparent object-contain drop-shadow-2xl"
 />
             </div>
           </div>
