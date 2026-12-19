@@ -180,8 +180,9 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
   height={700}
   priority
   fetchPriority="high"
+  quality={70}
   sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(100vw - 4rem), 820px"
-  className="h-auto w-full object-cover"
+  className="aspect-[1200/700] h-auto w-full bg-orange-50 object-cover"
 />
           </div>
 
@@ -196,7 +197,9 @@ const tocItems = extractHeadingsFromHtml(guide?.contentHtml || "");
     .replace(/<h3>(.*?)<\/h3>/g, (_, text) => {
       const clean = String(text).replace(/<[^>]+>/g, "").trim();
       return `<h3 id="${slugify(clean)}">${text}</h3>`;
-    }),
+    })
+    // In-article images load lazily so they never block the hero/text.
+    .replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"'),
 }}
           />
 
