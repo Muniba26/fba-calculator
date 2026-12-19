@@ -56,6 +56,17 @@ ${
         {/* CTA */}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           <Link
+            href="/product-hunting"
+            aria-current={pathname === "/product-hunting" ? "page" : undefined}
+            className={`hidden md:inline-flex min-h-11 items-center whitespace-nowrap px-4 py-2 rounded-full font-semibold transition ${
+              pathname === "/product-hunting"
+                ? "bg-orange-500 text-white shadow-sm"
+                : "text-gray-800 hover:bg-orange-100"
+            }`}
+          >
+            Product Hunting
+          </Link>
+          <Link
             href="/blog"
             className={`md:hidden inline-flex min-h-11 items-center px-3.5 py-2 rounded-full font-semibold transition ${
               pathname === "/blog" || pathname.startsWith("/blog/")

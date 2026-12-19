@@ -43,12 +43,18 @@ export default function HomePage() {
               </Link>
 
               <Link
-                href="/blog"
-                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-white text-gray-900 font-semibold px-7 py-3.5 rounded-full border border-gray-200 shadow-sm hover:border-orange-300 hover:text-orange-700 transition sm:w-auto"
+                href="/product-hunting"
+                className="inline-flex min-h-12 w-full items-center justify-center text-center bg-gray-900 text-white font-semibold px-7 py-3.5 rounded-full shadow-md shadow-gray-900/20 hover:bg-orange-600 transition sm:w-auto"
               >
-                Read the Blog: Amazon UAE &amp; KSA Selling
+                Find Winning Product
               </Link>
             </div>
+            <Link
+              href="/blog"
+              className="mt-4 inline-flex min-h-11 items-center font-semibold text-orange-700 underline decoration-orange-300 underline-offset-4 hover:text-orange-800"
+            >
+              Read the Blog: Amazon UAE &amp; KSA Selling
+            </Link>
 
             <ul className="mt-6 flex flex-wrap gap-2 text-sm font-medium text-gray-700">
               {["Free · No signup", "AED + SAR", "Profit · Margin · ROI", "Fees checked Dec 2026"].map((chip) => (
