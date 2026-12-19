@@ -37,7 +37,10 @@ ${
   alt="FBA Calculator UAE"
   width={40}
   height={40}
-  className="h-10 w-10 shrink-0 rounded-xl shadow-sm"
+  quality={70}
+  sizes="40px"
+  loading="eager"
+  className="h-10 w-10 shrink-0 rounded-xl bg-orange-50 shadow-sm"
 />
           <div className="min-w-0 leading-tight">
             <div className="truncate text-[15px] font-extrabold tracking-tight text-gray-900 sm:text-base">FBA Calculator <span className="text-orange-600">UAE</span></div>

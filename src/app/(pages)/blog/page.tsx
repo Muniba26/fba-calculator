@@ -76,10 +76,11 @@ export default function BlogPage() {
                 alt=""
                 width={800}
                 height={450}
-                sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) 50vw, 400px"
-                loading={index === 0 ? "eager" : "lazy"}
+                quality={65}
+                sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1280px) calc(50vw - 2rem), 400px"
+                loading={index < 3 ? "eager" : "lazy"}
                 fetchPriority={index === 0 ? "high" : "auto"}
-                className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                className="h-full w-full bg-orange-100 object-cover transition duration-300 group-hover:scale-[1.03]"
               />
               <span
                 aria-label={`Article number ${SORTED_GUIDES.length - index} of ${SORTED_GUIDES.length}`}
