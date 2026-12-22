@@ -20,6 +20,10 @@ export default function SiteFooter() {
           <Link href="/privacy" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">Privacy</Link>
           <Link href="/terms" className="inline-flex min-h-11 items-center hover:bg-orange-100 hover:text-orange-700 px-3 py-1.5 rounded-full transition">Terms</Link>
         </nav>
+
+        <a href="https://launchbuck.com/p/fba-calculator-uae-ksa" target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0">
+          <img src="https://launchbuck.com/badges/card-light.png" alt="FBA Calculator UAE & KSA — Featured on LaunchBuck" width="190" height="58" className="h-auto w-[150px] max-w-full" loading="lazy" />
+        </a>
       </div>
     </footer>
   );
