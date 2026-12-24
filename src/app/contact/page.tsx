@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Contact | FBA Calculator UAE",
+  title: "Contact",
   description:
     "Contact FBA Calculator UAE for questions, feedback or partnerships about the Amazon UAE and KSA FBA calculator.",
 };
