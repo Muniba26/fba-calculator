@@ -26,6 +26,82 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+  slug: "smart-starting-price-amazon-uae-ksa",
+  title: "Smart Starting Price: How to Price Your Amazon UAE & KSA Product",
+  excerpt: "Price low to win market space without losing money. Learn the market-entry, healthy-profit and premium prices with worked AED examples.",
+  seoTitle: "Smart Starting Price Amazon UAE & KSA | Pricing Guide for Sellers",
+  seoDescription: "How to set a smart starting price on Amazon UAE and Saudi Arabia: market-entry, healthy-profit and premium prices with worked AED examples after FBA fees.",
+  ogImage: "/og/smart-starting-price-amazon-uae-ksa-og.svg",
+  heroImage: "/articles/smart-starting-price-amazon-uae-ksa/smart-starting-price-hero.svg",
+  updatedAt: "December 2026",
+  relatedSlugs: [
+  "amazon-uae-fees-december-2026-update",
+  "amazon-uae-price-strategy",
+  "how-to-find-winning-products-for-amazon-uae",
+],
+    contentHtml: `
+      <p>Many new Amazon sellers price low at first to make space in the market, win first orders and collect reviews. That can be a smart launch strategy — but only if you know exactly how low you can go before every sale starts losing money.</p>
+      <p>That is why our free <a href="/calculator" style="color:#ea7c14;text-decoration:underline;font-weight:600;">Amazon FBA profit calculator for UAE &amp; KSA</a> includes <strong>Smart Starting Price</strong>: three prices calculated automatically from your own costs — a <strong>market-entry price</strong>, a <strong>healthy-profit price</strong> and a <strong>premium price</strong>. This guide explains each one with real worked examples.</p>
+
+      <h2>The Three Smart Starting Prices</h2>
+      <ul>
+        <li><strong>Market-entry price (0% margin):</strong> covers all your costs. Use a low starting price like this to make space in the market and collect your first reviews.</li>
+        <li><strong>Healthy-profit price (about 20% margin):</strong> a comfortable price once your listing is established and reviews are coming in.</li>
+        <li><strong>Premium price (about 35% margin):</strong> for when your brand is strong and customers trust your product quality.</li>
+      </ul>
+      <p>All three prices use the same verified Amazon fees as the calculator, checked on 10 December 2026, including fee changes at price thresholds. VAT, storage and returns are not included, so always confirm final fees in Seller Central.</p>
+
+      <h2>Worked Example 1: Product Cost AED 12</h2>
+      <p>Health &amp; Personal Care, standard parcel up to 0.25 kg, product cost AED 12, no shipping or PPC cost added. In the UAE this category pays 8% referral fee up to AED 50, and the FBA fee is AED 9.20 for prices above AED 25 up to AED 50.</p>
+      <ul>
+        <li><strong>Market-entry price: AED 23.05</strong> — profit about AED 0.01 per unit. You cover your costs while you win market space.</li>
+        <li><strong>Healthy-profit price: AED 29.45</strong> — profit about AED 5.89 per unit, about 20% margin.</li>
+        <li><strong>Premium price: AED 37.20</strong> — profit about AED 13.02 per unit, about 35% margin.</li>
+      </ul>
+      <p>At the calculator's example selling price of AED 32, this product earns AED 8.24 net profit, 25.75% margin and 68.67% ROI. Tap any Smart Starting Price card in the calculator and that price is copied into the Selling price box, so you can see the full breakdown instantly.</p>
+
+      <figure style="margin:30px 0;">
+        <img src="/articles/smart-starting-price-amazon-uae-ksa/smart-starting-price-seller.svg" alt="Amazon UAE seller checking smart starting prices before ordering stock" style="width:100%;height:auto;border-radius:16px;" />
+        <figcaption style="margin-top:8px;font-size:14px;color:#6b7280;">Check your three smart prices before ordering stock, not after the first sales report.</figcaption>
+      </figure>
+
+      <h2>Worked Example 2: Add Shipping and PPC</h2>
+      <p>Now the same category and size, but product cost AED 18, shipping to Amazon AED 3 and PPC AED 2 per unit — AED 23 invested in every unit before the sale:</p>
+      <ul>
+        <li><strong>Market-entry price: AED 35.00</strong> — profit AED 0.00 per unit.</li>
+        <li><strong>Healthy-profit price: AED 44.75</strong> — profit about AED 8.97 per unit, about 20% margin.</li>
+        <li><strong>Premium price: AED 66.40</strong> — profit about AED 23.24 per unit, about 35% margin.</li>
+      </ul>
+      <p>Notice the premium price jumps higher than you might expect. Above AED 50, Health &amp; Personal Care referral fee rises from 8% to 15%, and since <a href="/blog/amazon-uae-fees-december-2026-update" style="color:#ea7c14;text-decoration:underline;font-weight:600;">1 December 2026 the UAE FBA fee column above AED 50</a> is also higher — AED 10.20 instead of AED 9.20 for this size. Smart Starting Price already counts those threshold changes, so the three prices stay honest even when they cross AED 50.</p>
+
+      <h2>How to Use the Three Prices</h2>
+      <ol>
+        <li><strong>Launch near market-entry</strong> only for a short, planned period — first orders and reviews, not forever.</li>
+        <li><strong>Move to healthy-profit</strong> once reviews and ranking are stable. This is where most small brands should live.</li>
+        <li><strong>Test premium</strong> when your brand, images and reviews are stronger than competitors. If sales slow too much, step back.</li>
+        <li><strong>Recheck before every reorder.</strong> Supplier price, shipping and PPC change, so your three prices change too.</li>
+      </ol>
+      <p>Saudi Arabia sellers: switch the calculator to SAR. Amazon.sa fees and thresholds are different — for example Health &amp; Personal Care referral is 8.5% up to SAR 50 and 11% above — and Smart Starting Price recalculates all three prices for Saudi Arabia automatically.</p>
+
+      <h2>Price Smart Before You Buy Stock</h2>
+      <p>Still choosing what to sell? Start with our free <a href="/product-hunting" style="color:#ea7c14;text-decoration:underline;font-weight:600;">Find Winning Products</a> tool, then bring your best idea to the <a href="/calculator" style="color:#ea7c14;text-decoration:underline;font-weight:600;">FBA profit calculator</a> and check its market-entry, healthy-profit and premium prices before you pay any supplier. No signup needed.</p>
+    `,
+    faq: [
+      {
+        question: "What is Smart Starting Price on Amazon UAE?",
+        answer: "Smart Starting Price is a free tool in our FBA calculator that shows three prices from your own costs: a market-entry price at 0% margin, a healthy-profit price at about 20% margin, and a premium price at about 35% margin, using verified Amazon UAE and KSA fees.",
+      },
+      {
+        question: "Should new Amazon sellers price low at first?",
+        answer: "Pricing low at first can help win market space and first reviews, but only down to your market-entry price. Below that, every sale loses money after referral fee, FBA fee, product cost, shipping and PPC.",
+      },
+      {
+        question: "Why does the premium price jump above AED 50?",
+        answer: "Above AED 50 many UAE categories pay a higher referral percentage, and since 1 December 2026 the FBA fulfilment fee column above AED 50 is also higher. Smart Starting Price counts both changes automatically.",
+      },
+    ],
+  },
+  {
   slug: "amazon-uae-fees-december-2026-update",
   title: "Amazon UAE Fees December 2026: What Changed Above AED 50",
   excerpt: "Amazon.ae changed FBA and referral fees on 1 December 2026. Here is exactly what changed, who pays more, and how to price your product safely.",
