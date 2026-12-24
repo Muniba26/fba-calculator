@@ -31,7 +31,7 @@ export const GUIDES: Guide[] = [
   excerpt: "Price low to win market space without losing money. Learn the market-entry, healthy-profit and premium prices with worked AED examples.",
   seoTitle: "Smart Starting Price Amazon UAE & KSA | Pricing Guide for Sellers",
   seoDescription: "How to set a smart starting price on Amazon UAE and Saudi Arabia: market-entry, healthy-profit and premium prices with worked AED examples after FBA fees.",
-  ogImage: "/articles/smart-starting-price-amazon-uae-ksa/smart-starting-price-hero.svg",
+  ogImage: "/og/smart-starting-price-amazon-uae-ksa-og.svg",
   heroImage: "/articles/smart-starting-price-amazon-uae-ksa/smart-starting-price-hero.svg",
   updatedAt: "December 2026",
   relatedSlugs: [
