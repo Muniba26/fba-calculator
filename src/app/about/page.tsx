@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About FBA Calculator UAE | Amazon Seller Profit Tool",
+  title: "About — Amazon Seller Profit Tool for UAE & KSA",
   description:
     "Learn about FBA Calculator UAE, a simple Amazon seller fee and profit estimation tool built for UAE and KSA marketplace sellers.",
 };

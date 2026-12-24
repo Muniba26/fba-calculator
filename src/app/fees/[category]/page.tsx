@@ -35,6 +35,16 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: `Amazon ${name} FBA Fees UAE | Referral Fee & Profit Guide`,
     description: `Learn Amazon UAE FBA fees, referral fees, selling costs and profit calculation for ${name} products. Use the free UAE & KSA FBA calculator.`,
+    alternates: { canonical: `https://www.fbacalculatoruae.com/fees/${category}` },
+    openGraph: {
+      title: `Amazon ${name} FBA Fees UAE | Referral Fee & Profit Guide`,
+      description: `Amazon UAE referral and FBA fees for ${name} products, with a free profit calculator for UAE & KSA sellers.`,
+      url: `https://www.fbacalculatoruae.com/fees/${category}`,
+      siteName: "FBA Calculator UAE & KSA",
+      images: [{ url: "/og-image-1200x630.png", width: 1200, height: 630, alt: `Amazon ${name} FBA Fees UAE` }],
+      locale: "en_US",
+      type: "website",
+    },
   };
 }
 
@@ -142,6 +152,27 @@ export default async function CategoryPage({ params }: Props) {
         >
           Open FBA Calculator
         </a>
+        <nav aria-label="Related fee guides" className="mt-10 border-t border-gray-100 pt-6">
+          <h2 className="text-xl font-bold text-gray-900 mb-3">More Amazon UAE category fee guides</h2>
+          <ul className="flex flex-wrap gap-2">
+            {Object.entries(categories)
+              .filter(([slug]) => slug !== category)
+              .map(([slug, label]) => (
+                <li key={slug}>
+                  <a href={`/fees/${slug}`} className="inline-flex min-h-11 items-center rounded-full border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-orange-800 hover:bg-orange-100">
+                    {label} fees
+                  </a>
+                </li>
+              ))}
+          </ul>
+          <p className="mt-5 text-gray-700 leading-7">
+            Also read the{" "}
+            <a href="/blog/amazon-uae-fees-december-2026-update" className="font-semibold text-orange-700 underline underline-offset-4">December 2026 Amazon UAE fee changes</a>{" "}
+            and check your idea with{" "}
+            <a href="/product-hunting" className="font-semibold text-orange-700 underline underline-offset-4">Find Winning Products</a>{" "}
+            before ordering stock.
+          </p>
+        </nav>
       </section>
     </main>
   );

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | FBA Calculator UAE",
+  title: "Privacy Policy",
   description:
     "How FBA Calculator UAE (fbacalculatoruae.com) handles calculator inputs, analytics and cookies.",
 };

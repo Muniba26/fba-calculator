@@ -872,7 +872,7 @@ export default function FbaProfitCalculator() {
       <div className="mb-6 flex flex-col gap-4 sm:mb-8 md:flex-row md:items-start md:justify-between">
         <div>
           <h1 className="text-3xl font-bold text-neutral-900 sm:text-4xl">
-            FBA Profit Calculator
+            Amazon FBA Profit Calculator for UAE &amp; KSA
           </h1>
           <p className="mt-2 text-neutral-600">
             {market === "AED"

@@ -9,6 +9,17 @@ export const metadata: Metadata = {
   title: "Amazon FBA Calculator UAE 2026 | Free Profit & ROI Calculator",
   description:
     "Use our free Amazon FBA Calculator UAE to estimate Amazon.ae referral fees, FBA fees, profit margin and ROI in AED. Simple calculator for UAE and KSA sellers.",
+  alternates: { canonical: "https://www.fbacalculatoruae.com" },
+  openGraph: {
+    title: "Amazon FBA Calculator UAE 2026 | Free Profit & ROI Calculator",
+    description:
+      "Free Amazon FBA profit calculator for UAE & KSA sellers: referral fees, FBA fees, net profit, margin, ROI and Smart Starting Price.",
+    url: "https://www.fbacalculatoruae.com",
+    siteName: "FBA Calculator UAE & KSA",
+    images: [{ url: "/og-image-1200x630.png", width: 1200, height: 630, alt: "Amazon FBA Calculator UAE & KSA" }],
+    locale: "en_US",
+    type: "website",
+  },
 };
 export default function HomePage() {
   return (
@@ -76,7 +87,7 @@ export default function HomePage() {
 
               <Image
   src="/hero-image.webp"
-  alt="Amazon FBA boxes"
+  alt="Amazon FBA profit calculator for UAE and KSA sellers — delivery boxes"
   width={600}
   height={600}
   priority
