@@ -79,7 +79,7 @@ export default function BlogPage() {
           marketplace growth.
         </p>
         <ul className="mt-6 flex flex-wrap justify-center gap-2 text-sm font-medium text-neutral-700">
-          {["Fees checked Dec 2026", "Real AED / SAR examples", "Free calculator in every guide"].map((chip) => (
+          {["Latest Amazon fees", "Real AED / SAR examples", "Free calculator in every guide"].map((chip) => (
             <li key={chip} className="rounded-full border border-orange-200 bg-white px-3 py-1.5 shadow-sm">{chip}</li>
           ))}
         </ul>
