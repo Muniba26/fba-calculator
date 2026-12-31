@@ -19,7 +19,7 @@ export default function FbaCalculator() {
           </div>
 
           <div className="p-4 border rounded-xl hover:shadow transition">
-            <b>How to rank a product (2026)</b>
+            <b>How to rank a product (2027)</b>
             <p className="text-sm text-gray-500">Keywords + PPC</p>
           </div>
 
@@ -79,7 +79,7 @@ export default function FbaCalculator() {
 
             <li className="flex items-start gap-3">
               <span className="w-2 h-2 mt-2 rounded-full bg-orange-400"></span>
-              Updated for 2026 Amazon fees & rules
+              Updated for 2027 Amazon fees & rules
             </li>
 
             <li className="flex items-start gap-3">
