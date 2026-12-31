@@ -20,20 +20,45 @@ export const metadata: Metadata = {
   },
 };
 
-// Latest article first: sort by updatedAt ("Month YYYY") descending.
-// Equal dates keep their existing order in GUIDES (stable sort).
-// Serial numbers run from the total count at the top down to #1 at the
-// bottom, so a future article automatically appears on top with the
-// new highest serial number.
-function guideDateValue(updatedAt?: string): number {
-  if (!updatedAt) return 0;
-  const parsed = Date.parse(`1 ${updatedAt}`);
-  return Number.isNaN(parsed) ? 0 : parsed;
-}
+// Articles keep their original published order: the latest article
+// (#20) at the top, then descending to #1. Refreshing an article's
+// updatedAt date (for example the January 2027 update) must not move
+// it above newer articles. A future article not listed here appears
+// on top with the new highest serial number; add its slug to the top
+// of this list when publishing it.
+const ARTICLE_ORDER = [
+  "smart-starting-price-amazon-uae-ksa", // #20
+  "amazon-uae-fees-december-2026-update", // #19
+  "alexa-for-shopping-amazon-uae-ksa-sellers", // #18
+  "amazon-uae-vat-corporate-tax-2026-guide", // #17
+  "amazon-fba-vs-easy-ship-self-ship-uae", // #16
+  "how-expats-can-open-amazon-uae-seller-account", // #15
+  "how-to-start-amazon-ksa-2026", // #14
+  "amazon-fba-fees-uae", // #13
+  "amazon-uae-startup-budget-2026", // #12
+  "how-to-start-amazon-uae-2026", // #11
+  "how-to-optimize-listing-amazon-uae", // #10
+  "how-to-send-products-amazon-warehouse", // #9
+  "how-to-rank-product-amazon-uae", // #8
+  "amazon-uae-price-strategy", // #7
+  "how-to-find-winning-products-for-amazon-uae", // #6
+  "amazon-uae-vs-noon-uae", // #5
+  "how-to-find-supplier-for-amazon-uae", // #4
+  "how-to-get-reviews-on-amazon-uae", // #3
+  "how-to-run-ppc-amazon-uae", // #2
+  "how-to-use-social-media-for-product-sell", // #1
+];
 
-const SORTED_GUIDES = [...GUIDES].sort(
-  (a, b) => guideDateValue(b.updatedAt) - guideDateValue(a.updatedAt),
-);
+const ORDER_INDEX = new Map(ARTICLE_ORDER.map((slug, index) => [slug, index]));
+
+const SORTED_GUIDES = [...GUIDES].sort((a, b) => {
+  const aIndex = ORDER_INDEX.get(a.slug);
+  const bIndex = ORDER_INDEX.get(b.slug);
+  if (aIndex === undefined && bIndex === undefined) return 0;
+  if (aIndex === undefined) return -1;
+  if (bIndex === undefined) return 1;
+  return aIndex - bIndex;
+});
 
 export default function BlogPage() {
   return (
