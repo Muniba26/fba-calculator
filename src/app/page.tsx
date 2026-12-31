@@ -6,12 +6,12 @@ import HomeProductResearchSection from "@/components/HomeProductResearchSection"
 import HomeFaqSection from "@/components/HomeFaqSection";
 
 export const metadata: Metadata = {
-  title: "Amazon FBA Calculator UAE 2026 | Free Profit & ROI Calculator",
+  title: "Amazon FBA Calculator UAE 2027 | Free Profit & ROI Calculator",
   description:
     "Use our free Amazon FBA Calculator UAE to estimate Amazon.ae referral fees, FBA fees, profit margin and ROI in AED. Simple calculator for UAE and KSA sellers.",
   alternates: { canonical: "https://www.fbacalculatoruae.com" },
   openGraph: {
-    title: "Amazon FBA Calculator UAE 2026 | Free Profit & ROI Calculator",
+    title: "Amazon FBA Calculator UAE 2027 | Free Profit & ROI Calculator",
     description:
       "Free Amazon FBA profit calculator for UAE & KSA sellers: referral fees, FBA fees, net profit, margin, ROI and Smart Starting Price.",
     url: "https://www.fbacalculatoruae.com",
