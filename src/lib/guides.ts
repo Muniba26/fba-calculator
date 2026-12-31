@@ -200,13 +200,13 @@ export const GUIDES: Guide[] = [
   },
   {
   slug: "how-to-start-amazon-uae-2026",
-  title: "How to Start Selling on Amazon UAE in 2026",
+  title: "How to Start Selling on Amazon UAE in 2027",
   excerpt: "Step-by-step beginner guide to start selling on Amazon UAE legally and correctly in 2026.",
-  seoTitle: "How to Start Selling on Amazon UAE 2026 | Complete Beginner Seller Guide",
-  seoDescription: "Learn how to start selling on Amazon UAE in 2026 step-by-step. Complete beginner guide covering setup, product selection, and first sales.",
+  seoTitle: "How to Start Selling on Amazon UAE 2027 | Complete Beginner Seller Guide",
+  seoDescription: "Learn how to start selling on Amazon UAE in 2027 step-by-step. Complete beginner guide covering setup, product selection, and first sales.",
   ogImage: "/og/how-to-start-amazon-uae-2026.png",
   heroImage: "/articles/how-to-start-amazon-uae-2026/dubai-burj-khalife.webp",
-  updatedAt: "March 2026",
+  updatedAt: "January 2027",
   relatedSlugs: [
   "how-to-find-winning-products-for-amazon-uae",
   "how-to-find-supplier-for-amazon-uae",
@@ -215,7 +215,7 @@ export const GUIDES: Guide[] = [
 ],
     contentHtml: `
     
-      <p>If you want to start selling on Amazon UAE in 2026, this step-by-step guide will show you exactly how to register, get your license, open the right bank account, and launch your first product legally in the UAE. The opportunity is still strong, but competition is growing fast.</p>
+      <p>If you want to start selling on Amazon UAE in 2027, this step-by-step guide will show you exactly how to register, get your license, open the right bank account, and launch your first product legally in the UAE. The opportunity is still strong, but competition is growing fast.</p>
 
       <p>I've been a brand owner on Amazon UAE and Noon UAE for the past 4 years. In this Amazon UAE seller guide, I'm sharing what actually worked for me, the mistakes to avoid, and the exact steps I would follow if I were starting from scratch in 2026.</p>
 
@@ -440,7 +440,7 @@ export const GUIDES: Guide[] = [
     `,
     faq: [
   {
-    question: "How can I start selling on Amazon UAE in 2026?",
+    question: "How can I start selling on Amazon UAE in 2027?",
     answer:
       "You can start by creating a seller account, preparing your business and tax documents, selecting a product category, and checking profit margins before launching.",
   },
@@ -468,13 +468,13 @@ howToSteps: [
   },
 {
   slug: "how-to-start-amazon-ksa-2026",
-  title: "How to Start Selling on Amazon KSA in 2026",
-  excerpt:"Step-by-step beginner guide to start selling on Amazon Saudi Arabia (KSA) in 2026, including registration, documents, CR, Iqama, bank verification, and launch strategy.",
-  seoTitle: "How to Start Selling on Amazon KSA in 2026 | Saudi Seller Guide",
-  seoDescription: "Complete guide on how to start selling on Amazon Saudi Arabia (KSA) in 2026. Learn registration, requirements, fees, verification and launch process step by step.",
+  title: "How to Start Selling on Amazon KSA in 2027",
+  excerpt:"Step-by-step beginner guide to start selling on Amazon Saudi Arabia (KSA) in 2027, including registration, documents, CR, Iqama, bank verification, and launch strategy.",
+  seoTitle: "How to Start Selling on Amazon KSA in 2027 | Saudi Seller Guide",
+  seoDescription: "Complete guide on how to start selling on Amazon Saudi Arabia (KSA) in 2027. Learn registration, requirements, fees, verification and launch process step by step.",
   ogImage: "/og/how-to-start-amazon-ksa-2026.png",
   heroImage: "/articles/how-to-start-amazon-ksa-in-2026/hero-image.webp",
-  updatedAt: "April 2026",
+  updatedAt: "January 2027",
   relatedSlugs: [
     "how-to-start-amazon-uae-2026",
     "how-to-find-winning-products-for-amazon-uae",
@@ -696,7 +696,6 @@ howToSteps: [
 
     <p>After registration, continue with our <a href="/blog/how-to-find-supplier-for-amazon-uae" style="color:#2563eb;text-decoration:underline;">supplier guide</a> and our <a href="/blog/how-to-run-ppc-amazon-uae" style="color:#2563eb;text-decoration:underline;">Amazon PPC guide</a> to build your KSA launch properly.</p>
 
-    <p><em>Based on the source document you provided for Amazon KSA 2026 setup and verification steps.</em></p>
 
     <h2>Frequently Asked Questions</h2>
 
@@ -777,7 +776,7 @@ howToSteps: [
 
       <p>From years of selling on Amazon UAE, I’ve learned that the product matters — but the listing decides whether the product gets seen and bought. A weak listing can ruin a strong product, while a well-optimized listing can outperform better products with poor presentation.</p>
 
-      <p>If you're new, read this together with our guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE in 2026</a>.</p>
+      <p>If you're new, read this together with our guide on <a href="/blog/how-to-start-amazon-uae-2026" style="color:#2563eb;text-decoration:underline;">How to Start Selling on Amazon UAE in 2027</a>.</p>
 
       <h2>What Amazon UAE Listing Optimization Actually Means</h2>
 
@@ -1955,11 +1954,11 @@ howToSteps: [
   slug: "amazon-uae-vs-noon-uae",
   title: "Amazon UAE vs Noon UAE",
   excerpt: "Comparison guide between Amazon UAE and Noon UAE for sellers deciding which platform to choose.",
-  seoTitle: "Amazon UAE vs Noon UAE (2026): Which Platform Is More Profitable?",
+  seoTitle: "Amazon UAE vs Noon UAE (2027): Which Platform Is More Profitable?",
   seoDescription: "Compare Amazon UAE vs Noon UAE for sellers. Learn fees, traffic, competition, logistics and profit differences before choosing your marketplace.",
   ogImage: "/og/amazon-uae-vs-noon-uae.png",
   heroImage: "/articles/amazon-uae-vs-noon-uae/amazon-vs-noon.webp",
-  updatedAt: "March 2026",
+  updatedAt: "January 2027",
   relatedSlugs: [
   "how-to-start-amazon-uae-2026",
   "amazon-uae-price-strategy",
@@ -3191,13 +3190,13 @@ howToSteps: [
 
   {
   slug: "amazon-fba-fees-uae",
-  title: "Amazon FBA Fees UAE (2026)",
+  title: "Amazon FBA Fees UAE (2027)",
   excerpt: "Complete breakdown of Amazon FBA fees in UAE including referral, fulfillment, storage and hidden costs every seller must know.",
-  seoTitle: "Amazon FBA Fees UAE (2026) | Full Cost Breakdown for Sellers",
+  seoTitle: "Amazon FBA Fees UAE (2027) | Full Cost Breakdown for Sellers",
   seoDescription: "Learn Amazon FBA fees in UAE including referral, fulfillment, storage and hidden costs. Calculate your profit before selling on Amazon UAE.",
   ogImage: "/og/amazon-fba-fees-uae.png",
   heroImage: "/articles/amazon-fba-fees-uae/fees-uae.webp",
-  updatedAt: "April 2026",
+  updatedAt: "January 2027",
   relatedSlugs: [
     "how-to-start-amazon-uae-2026",
     "amazon-uae-price-strategy",
@@ -3367,16 +3366,16 @@ howToSteps: [
 },
 {
   slug: "amazon-uae-startup-budget-2026",
-  title: "Amazon UAE Startup Budget 2026",
+  title: "Amazon UAE Startup Budget 2027",
   excerpt:
     "A practical guide for serious beginners in the UAE market covering realistic startup costs, inventory, PPC, hidden expenses, and profit planning.",
   seoTitle:
-    "Amazon UAE Startup Budget 2026 | How Much Money Do You Need?",
+    "Amazon UAE Startup Budget 2027 | How Much Money Do You Need?",
   seoDescription:
     "Learn the realistic Amazon UAE startup budget for 2026, including inventory, shipping, Amazon fees, PPC ads, hidden costs, and profit examples for beginners.",
   ogImage: "/og/amazon-uae-startup-budget-2026.png",
   heroImage: "/articles/amazon-uae-startup-budget-2026/startup-budget.webp",
-  updatedAt: "April 2026",
+  updatedAt: "January 2027",
   relatedSlugs: [
     "how-to-start-amazon-uae-2026",
     "amazon-fba-fees-uae",
@@ -3619,18 +3618,18 @@ howToSteps: [
   excerpt:
     "Learn how expats and non-residents can open an Amazon UAE seller account, including documents, UAE commercial license, VAT registration, verification and setup steps.",
   seoTitle:
-    "How Expats Can Open an Amazon UAE Seller Account | 2026 Guide",
+    "How Expats Can Open Amazon UAE Seller Account | 2027 Guide",
   seoDescription:
     "Complete guide for expats and non-residents to open an Amazon UAE seller account. Learn required documents, UAE license, VAT registration and Amazon seller verification steps.",
   ogImage: "/og/how-expats-can-open-amazon-uae-seller-account.png",
   heroImage:
     "/articles/how-expats-can-open-amazon-uae-seller-account/dubai-expat-amazon-seller.webp",
-  updatedAt: "May 2026",
+  updatedAt: "January 2027",
   authorLine: "Written by an Amazon UAE & Noon UAE Brand Owner",
 
   relatedSlugs: [
     "how-to-start-amazon-uae-2026",
-    "how-to-start-amazon-ksa-in-2026",
+    "how-to-start-amazon-ksa-2026",
     "how-to-send-products-amazon-warehouse",
     "amazon-uae-vs-noon-uae",
     "how-to-find-supplier-for-amazon-uae",
@@ -3853,11 +3852,11 @@ howToSteps: [
 
 {
   slug: "amazon-fba-vs-easy-ship-self-ship-uae",
-  title: "Amazon FBA vs Easy Ship vs Self-Ship UAE 2026",
+  title: "Amazon FBA vs Easy Ship vs Self-Ship UAE 2027",
   subtitle: "A practical comparison guide for Amazon UAE sellers choosing the right fulfillment method.",
   excerpt:
     "Compare Amazon FBA, Easy Ship and Self-Ship in UAE. Learn which fulfillment method is better for Amazon.ae sellers based on cost, control, delivery and seller growth.",
-  seoTitle: "Amazon FBA vs Easy Ship vs Self-Ship UAE | 2026 Guide",
+  seoTitle: "Amazon FBA vs Easy Ship vs Self-Ship UAE | 2027 Guide",
   seoDescription:
     "Compare Amazon FBA, Easy Ship and Self-Ship in UAE. Learn which fulfillment method is best for Amazon.ae sellers based on cost, control and delivery.",
   ogImage: "/og/amazon-fba-vs-easy-ship-self-ship-uae-2026.webp",
@@ -3867,7 +3866,7 @@ howToSteps: [
   heroImage:
     "/articles/amazon-fba-vs-easy-ship-self-ship-uae/amazon-fba-warehouse-uae.webp",
 
-  updatedAt: "June 2026",
+  updatedAt: "January 2027",
   authorLine: "FBA Calculator UAE Team",
   relatedSlugs: [
     "amazon-fba-fees-uae",
@@ -4229,19 +4228,19 @@ howToSteps: [
 },
 {
   slug: "amazon-uae-vat-corporate-tax-2026-guide",
-  title: "Amazon UAE VAT & Corporate Tax Guide for Sellers (2026)",
+  title: "Amazon UAE VAT & Corporate Tax Guide for Sellers (2027)",
   subtitle:
     "VAT registration thresholds, corporate tax bands, Small Business Relief, free zone rules, and practical compliance steps for Amazon.ae sellers.",
   excerpt:
-    "A practical 2026 guide explaining how UAE VAT and corporate tax affect Amazon sellers, including registration thresholds, the 5% VAT rate, 0% and 9% corporate tax bands, Small Business Relief, and seller compliance.",
+    "A practical 2027 guide explaining how UAE VAT and corporate tax affect Amazon sellers, including registration thresholds, the 5% VAT rate, 0% and 9% corporate tax bands, Small Business Relief, and seller compliance.",
   seoTitle:
-    "Amazon UAE VAT & Corporate Tax Guide 2026 | Seller Rules",
+    "Amazon UAE VAT & Corporate Tax Guide 2027 | Seller Rules",
   seoDescription:
-    "Learn UAE VAT registration thresholds, the 5% VAT rate, 0% and 9% corporate tax bands, Small Business Relief, free zone rules, and compliance steps for Amazon UAE sellers in 2026.",
+    "Learn UAE VAT registration thresholds, the 5% VAT rate, 0% and 9% corporate tax bands, Small Business Relief, free zone rules, and compliance steps for Amazon UAE sellers in 2027.",
   ogImage: "/og/amazon-uae-vat-corporate-tax-2026-guide.png",
   heroImage:
     "/articles/amazon-uae-vat-corporate-tax-2026-guide/amazon-uae-vat-corporate-tax-2026-guide-hero.png",
-  updatedAt: "July 2026",
+  updatedAt: "January 2027",
   authorLine: "FBA Calculator UAE Team",
 
   relatedSlugs: [
@@ -4298,7 +4297,7 @@ howToSteps: [
     <p>
       Before opening your seller account, review our complete guide on
       <a href="/blog/how-to-start-amazon-uae-2026">
-        how to start selling on Amazon UAE in 2026
+        how to start selling on Amazon UAE in 2027
       </a>.
       It explains the broader setup process, including licensing, banking,
       account verification, product selection, and launch planning.
@@ -4587,7 +4586,7 @@ howToSteps: [
       return, and an eligible person must still register in order to file and
       make the election. Under the current rules, Small Business Relief is
       available for eligible tax periods ending on or before
-      <strong>31 December 2026</strong>.
+      <strong>31 December 2029</strong> (extended by Ministerial Decision No. 131 of 2026).
     </p>
 
     <p>
@@ -4711,7 +4710,7 @@ howToSteps: [
         <tr>
           <td>Small Business Relief</td>
           <td>Eligible Resident Person with revenue no more than AED 3 million</td>
-          <td>Elect in the return for eligible periods ending by 31 December 2026</td>
+          <td>Elect in the return for eligible periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026)</td>
         </tr>
       </tbody>
     </table>
@@ -4756,7 +4755,7 @@ howToSteps: [
       </li>
     </ul>
 
-    <h2>How to Stay Compliant</h2>
+    <h2>UAE E-Invoicing in 2027</h2><p>Businesses with revenue of AED 50 million or more implement e-invoicing from 1 January 2027. Smaller businesses should appoint an Accredited Service Provider by 31 March 2027 and implement by 1 July 2027. Most small Amazon sellers will be in the July 2027 group; check Ministry of Finance guidance for your exact category.</p><h2>How to Stay Compliant</h2>
 
     <figure>
       <img
@@ -4912,7 +4911,7 @@ howToSteps: [
     {
       question: "What is Small Business Relief for UAE Amazon sellers?",
       answer:
-        "An eligible UAE Resident Person with revenue no more than AED 3 million in the relevant and previous tax periods may elect to be treated as having no taxable income. The election is made in the Corporate Tax return and currently applies to eligible periods ending on or before 31 December 2026.",
+        "An eligible UAE Resident Person with revenue no more than AED 3 million in the relevant and previous tax periods may elect to be treated as having no taxable income. The election is made in the Corporate Tax return and currently applies to eligible periods ending on or before 31 December 2029, after Ministerial Decision No. 131 of 2026 extended the relief.",
     },
     {
       question: "Does the FBA Calculator UAE include VAT and Corporate Tax?",

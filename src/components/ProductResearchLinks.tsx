@@ -20,7 +20,7 @@ const researchPages = [
       "Build a profitable pricing strategy that survives Amazon fees and competition.",
   },
   {
-    title: "Amazon FBA Fees UAE (2026)",
+    title: "Amazon FBA Fees UAE (2027)",
     href: "/blog/amazon-fba-fees-uae",
     description:
       "Complete breakdown of referral, fulfillment, storage and hidden costs.",
@@ -32,7 +32,7 @@ const researchPages = [
       "Run Amazon PPC campaigns in UAE to increase visibility, traffic and sales.",
   },
   {
-    title: "Amazon UAE Startup Budget 2026",
+    title: "Amazon UAE Startup Budget 2027",
     href: "/blog/amazon-uae-startup-budget-2026",
     description:
       "Realistic startup costs, inventory, PPC, hidden expenses and profit planning.",
